@@ -268,3 +268,9 @@ The maintenance sequence is: review the runtime diff, update the current integri
 record without rebinding historical scores, and run every command in the repository's
 CI workflow before committing. Strict provenance checks apply to factual maintenance
 records as well as earlier ledger sections.
+
+## 2026-12-27 · Access beyond the harbor
+
+In the invented port exchange the road changes the strategic claim. Once conceded, security of the route opens the question of obligations. This uses the movement from place to judgment in the voice notes on R3 and R4. A new tunnel through a valley provided the editorial comparison. The answer should turn on the connections it changes. A source question distinguishes travel testimony, a dated forecast and a contemporary inference.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
