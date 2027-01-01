@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798808049.204272,
+  "delivery_status": "candidate",
+  "summary": "The authorial prose of 23 supplied English books was read continuously. The April 2004 recognition of error remains distinct from the loss of hope in February 2006. Kaplan reverses his old judgment of the Arabists. Witnesses, later editions and arguments for intervention retain their own settings. The ledger identifies recovered PDF and EPUB text and qualified OCR in Balkan Ghosts. Apparatus outside the recorded ranges is not claimed.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "candidate",
+  "runtime_error": null,
+  "runtime_hash": "sha256:307aa3d22fb8f67ca15c0a63f76d95849c9769ea8cb884ce49a566957603d6b7",
+  "module_hashes": {
+    "SKILL.md": "sha256:f308a9a3c7b2253446ea44bf800e7e4e4ebbd94504f242a2c4b6f627e266a734",
+    "references/framework/decisions.md": "sha256:efaf16965ebff2c455790f1a9d5fefcd37224b0d3f6154359acd44002b4b8f97",
+    "references/framework/index.md": "sha256:8ce580b80823fd0da5f1d869ec82eb837a91da4ce5a8cf1cbb2cac368b45a56f",
+    "references/framework/inquiry.md": "sha256:8d17d07cb4a6174ab21f5826c6df82ea6aa9763cf2f2ead73649521d63e7e889",
+    "references/framework/lenses.md": "sha256:2b90dc65d02c456d568cea4c21e02733499cf2b2c8bf8b2510aac871d5d48dc9",
+    "references/framework/mechanisms.md": "sha256:d606c4ab355a3581ff91e52625e1a5c85dd9464799f67fa8707fe8217e82fd2d",
+    "references/voice/architecture.md": "sha256:6b1c3bc7621f276a208c2835fd2c65b446f26b25aa1309860e1108e106bac976",
+    "references/voice/index.md": "sha256:6e934033334059b7d619d1a9497bf608ef06762c1312e414fe7a58135e37275a",
+    "references/voice/stance.md": "sha256:05448339a1b3978f63f4ba3a63b867bb5137dcee4e6c213ca589b536552db892",
+    "references/voice/texture.md": "sha256:4ae8ab27a235aeff6f293dbac216524e5083798d65607a979193f9b0ac44814c"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "failed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": false,
+        "detail": "README.md: missing local link transworld-identity/validation.json",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 23 (full 23, partial 0) | contributing 23 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 23,
+      "full": 23,
+      "partial": 0,
+      "contributing": 23,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 7421.03,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 42463.87,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 56959.23,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 28952.1,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 41906.03,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 37621.2,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 33140.4,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 29970.37,
+        "review_point": 5000
+      }
+    ],
+    "errors": 1,
+    "warnings": 0,
+    "verdict": "FAIL",
+    "load_estimates": {
+      "standing_tokens_est": 12106.43
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The authorial prose of 23 supplied English books was read continuously. The April 2004 recognition of error remains distinct from the loss of hope in February 2006. Kaplan reverses his old judgment of the Arabists. Witnesses, later editions and arguments for intervention retain their own settings. The ledger identifies recovered PDF and EPUB text and qualified OCR in Balkan Ghosts. Apparatus outside the recorded ranges is not claimed.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:bd5991a6d2118497399883906ca37f318e9bb0a2700ada98e99b59777b85c285",
+      "references/framework/decisions.md": "sha256:01389b0cd86abfea19d78b13a7fa000166394b300684e8d31002a4f3c93efe72",
+      "references/framework/index.md": "sha256:6f43f01fc5dfefcc84108efa118ee7ad760c0a208d861a0b1cf2568c7b9505f1",
+      "references/framework/inquiry.md": "sha256:f1bc62d114317890916d61614b23eca78046f60dd089276851e74651755c9e30",
+      "references/framework/lenses.md": "sha256:c24069d3e0e433e2ed004d3477ba330276047f42dca1064498e9a061946e5f70",
+      "references/framework/mechanisms.md": "sha256:d47d4cc65b436431d4d87247ea0448bd4b898ddace4e727617415f74a283271e",
+      "references/voice/architecture.md": "sha256:a87ddac05ef27afec9b1ec25d586df4fee3fe61cf6fcbeb5d3b9a9087a9198b1",
+      "references/voice/index.md": "sha256:c5e909b5dbcb985d7479bb81159dde37c71215d6f30271dc0cbf9406b6ff3e82",
+      "references/voice/stance.md": "sha256:c8e938f499746d8568a9ee3918691c8e67bc8fd58e2b38b5f94cef2d092b7407",
+      "references/voice/texture.md": "sha256:55cc629109ccc87f0243f38f71fb25cba905bf04d7117dc25e6d2da7fed1d7b9",
+      "transworld-identity/scope.md": "sha256:95caf5f6c69b26293f684b9782d2d5a48209640bb719a621dfa404e09a5ef967",
+      "transworld-identity/provenance.md": "sha256:a6ab160ecf256e4f7969be1f12e631868670d1ffdec31643e252b562cd7467c1",
+      "transworld-identity/question-map.json": "sha256:0ff07304d1e2b2b0f3939a230da34efe6ecd580a7744d7c41be8290eb611b6b0"
+    },
+    "note_hash": "sha256:0c0547c20ef077b6bba0be0302c4f05fafdf661dc52f4e168efec3a3e5ab6a9d"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Candidate. Package integrity or source support is incomplete.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}

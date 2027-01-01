@@ -1,5 +1,13 @@
 # Changelog
 
+## Robert D. Kaplan and the complete English reading (2027-01-01)
+
+The repository and discovery entry use the author’s full byline, with `robert-d-kaplan` as the skill name. [Reading records](transworld-identity/reading-records.json) now cover the continuous authorial text of 23 English books. The indexes and seven depth files preserve dated corrections, including the two distinct moments in Kaplan’s reckoning with Iraq. See the [editorial record](transworld-identity/provenance.md).
+
+## Fixed frameworks and voice (2026-12-31)
+
+The [reading record](transworld-identity/question-map.json) covers selected passages in 23 books. The two indexes lead to seven files organized by question. The [migration review](transworld-identity/migration-review.md) traces earlier work. The [current provenance](transworld-identity/provenance.md) separates historical checks and recognition from the changed runtime.
+
 ## Activation entry (2026-09-17)
 
 - Require full reading of the core, voice and frameworks before the first substantive
@@ -73,5 +81,5 @@ Initial public release.
 - M1 (ground → map → moral modulation) was elevated to the core below the 0.55 composite cut under the variation and sparsity-protection rules; the elevation is logged in `provenance.md`
 - Interactional moves are reconstructed from monologic prose; the corpus contains no interviews, debates, or decision records
 
-[Unreleased]: https://github.com/ariel-lee-1023/Kaplan-perspective/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/ariel-lee-1023/Kaplan-perspective/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ariel-lee-1023/Robert-D-Kaplan/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ariel-lee-1023/Robert-D-Kaplan/releases/tag/v1.0.0

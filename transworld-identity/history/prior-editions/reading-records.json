@@ -1,0 +1,1656 @@
+{
+  "measure": "An inventory record identifies a supplied source and the complete turns selected for analysis. Episode groups relate uses of a passage across functions or accounts. Group labels confer no independent witness count. See question-map.json for actual scope and exclusions.",
+  "works": [
+    {
+      "title": "Adriatic",
+      "by": "Robert D. Kaplan",
+      "edition": "AD, English 2022 Random House, eISBN 9780399591068 (L1–5)",
+      "file": "Adriatic-A-Concert-of-Civilization-at-the-End-of-the-Modern-Age-Robert-D-Kaplan.md",
+      "sha256": "98dbda6e59259bdbe2ac7a083185febde9458dfbe83e88c08a2e9f4e4a7dae24",
+      "lines": 4824,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Seven-work baseline, matching source digest",
+      "limits": "The itinerary and the eventual writing differ in date. Keep the critic, quoted scholars and the retrospective narrator separate.",
+      "contributions": [
+        {
+          "id": "O62",
+          "episode": "O62",
+          "locator": "Rimini, L37–67",
+          "role": "support",
+          "claim": "Familiarity changes the observer as well as the description.",
+          "home": "references/voice/stance.md#The solitude of the older traveler"
+        },
+        {
+          "id": "O63",
+          "episode": "O63",
+          "locator": "Tempio Malatestiano, L97–181",
+          "role": "support",
+          "claim": "An encounter with a work can survive a devastating political judgment.",
+          "home": "references/framework/decisions.md#Pound in Rimini"
+        },
+        {
+          "id": "O64",
+          "episode": "ravenna",
+          "locator": "Ravenna and the Gothic War, L283–319",
+          "role": "support",
+          "claim": "The costs of conquest can erode the power needed to keep it.",
+          "home": "references/framework/mechanisms.md#Victory with a deteriorating position"
+        },
+        {
+          "id": "O65",
+          "episode": "ravenna",
+          "locator": "Ravenna, L355–363",
+          "role": "support",
+          "claim": "The position of a portrait can be an argument about the source of legitimacy.",
+          "home": "references/framework/lenses.md#Where the emperor’s authority resides"
+        },
+        {
+          "id": "O66",
+          "episode": "ravenna",
+          "locator": "Ravenna, L391–429",
+          "role": "support",
+          "claim": "Make the association travel in both directions.",
+          "home": "references/voice/architecture.md#Dante and the afterlife of an image"
+        },
+        {
+          "id": "O67",
+          "episode": "venice-government",
+          "locator": "Oakley and Frazer, L439–455 and L555–563",
+          "role": "support",
+          "claim": "Rival jurisdictions can cultivate limits within sacred rule.",
+          "home": "references/framework/mechanisms.md#Medieval beginnings of the West"
+        },
+        {
+          "id": "O68",
+          "episode": "venice-government",
+          "locator": "Venice, L481–543",
+          "role": "support",
+          "claim": "Institutional durability can depend on arrangements that eventually prevent adaptation.",
+          "home": "references/framework/mechanisms.md#The protected republic and the rapacious empire"
+        },
+        {
+          "id": "O69",
+          "episode": "venice-government",
+          "locator": "Venice, L481–491",
+          "role": "support",
+          "claim": "A change of sound prepares a change in the quality of attention.",
+          "home": "references/voice/texture.md#Before the political use of Venice"
+        },
+        {
+          "id": "O70",
+          "episode": "O70",
+          "locator": "Trieste, L663 and L687–809",
+          "role": "other speaker",
+          "cue": "Magris in Trieste",
+          "claim": "Take a literary association to a meeting that can revise it.",
+          "home": "references/voice/architecture.md#The Italian coast facing inland"
+        },
+        {
+          "id": "O71",
+          "episode": "malcolm-frontier",
+          "locator": "Roth and the frontier, L887–959",
+          "role": "support",
+          "claim": "Test imperial nostalgia by following a family’s obligations.",
+          "home": "references/framework/inquiry.md#Who could live above nationality"
+        },
+        {
+          "id": "O72",
+          "episode": "malcolm-frontier",
+          "locator": "Malcolm, L943–959",
+          "role": "revision",
+          "cue": "Later reading of Noel Malcolm",
+          "claim": "Disclose what it costs to attend to a hostile critic.",
+          "home": "references/voice/stance.md#An education through resentment"
+        },
+        {
+          "id": "O73",
+          "episode": "croatia-return",
+          "locator": "Croatia, L1101–1119 and L1169–1191",
+          "role": "revision",
+          "cue": "Return to Croatia",
+          "claim": "A return visit can disprove the very correction one intended to make.",
+          "home": "references/framework/inquiry.md#An unwelcome second correction"
+        },
+        {
+          "id": "O74",
+          "episode": "croatia-return",
+          "locator": "Dalmatia, L1169–1191",
+          "role": "revision",
+          "cue": "Nationalism reconsidered",
+          "claim": "A historically formed identity can acquire the force of a natural fact.",
+          "home": "references/framework/mechanisms.md#How a modern nation can become terribly real"
+        },
+        {
+          "id": "O75",
+          "episode": "O75",
+          "locator": "Montenegro, Albania and Corfu, L1373–1612 and L1705–1721",
+          "role": "support",
+          "claim": "Finish a voyage through collective histories at the scale of displacement.",
+          "home": "references/voice/architecture.md#Where a concert of civilizations ends"
+        }
+      ]
+    },
+    {
+      "title": "An Empire Wilderness",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Vintage Departures, 1999 · English · e-book ISBN 9780804153492",
+      "file": "An Empire Wilderness.md",
+      "sha256": "65c683c54fe9271277817eca8cd1daa42a78488205d71aede9c63829782acab2",
+      "lines": 4265,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Late 1990s interviews and conditional political futures. The basket weaver and Kemmis speak for themselves.",
+      "contributions": [
+        {
+          "id": "N19",
+          "episode": "N19",
+          "locator": "Ch. 9, L1213–1225",
+          "role": "support",
+          "claim": "Market exchange can cross national boundaries while deepening a class division.",
+          "home": "references/framework/lenses.md#Two kinds of cosmopolitanism"
+        },
+        {
+          "id": "N20",
+          "episode": "N20",
+          "locator": "Ch. 30, L3615–3633",
+          "role": "support",
+          "claim": "Keep the darkest speculation inside a wider account of contradictory change.",
+          "home": "references/voice/architecture.md#What stays in view at Vicksburg"
+        },
+        {
+          "id": "N52",
+          "episode": "N52",
+          "locator": "Ch. 25, L3157–3165",
+          "role": "other speaker",
+          "cue": "The basket weaver in southern Oregon",
+          "claim": "The answer to a research question can disclose how dated its premise already sounds.",
+          "home": "references/voice/stance.md#The person who cannot imagine the question"
+        },
+        {
+          "id": "N53",
+          "episode": "N53",
+          "locator": "Ch. 26, L3233–3245",
+          "role": "support",
+          "claim": "The scale of commerce, government and patriotism need not coincide.",
+          "home": "references/framework/lenses.md#Continental life without national sentiment"
+        }
+      ]
+    },
+    {
+      "title": "Asia’s Cauldron",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2014 · English · e-book ISBN 9780812994339",
+      "file": "Asia’s Cauldron.md",
+      "sha256": "7cddb3522f5b5fb96eec97f431fb9ebc28c953100eb797a2187355387dd5ca17",
+      "lines": 2158,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Contemporary at the time of the book. The argument of Hugh White is an objection. No retrospective success is assumed.",
+      "contributions": [
+        {
+          "id": "N32",
+          "episode": "east-asian-balance",
+          "locator": "Ch. I, L290–294",
+          "role": "support",
+          "claim": "Equal forces need not offset unequal geographic advantages.",
+          "home": "references/framework/lenses.md#Parity and equilibrium"
+        },
+        {
+          "id": "N33",
+          "episode": "east-asian-balance",
+          "locator": "Ch. I, L296–304",
+          "role": "other speaker",
+          "cue": "Hugh White’s challenge",
+          "claim": "The case for continued American primacy can itself be challenged.",
+          "home": "references/framework/decisions.md#Make room for the power being balanced"
+        },
+        {
+          "id": "N34",
+          "episode": "N34",
+          "locator": "Epilogue, L1146–1152",
+          "role": "support",
+          "claim": "An apparently marginal concern changes the range of plausible futures.",
+          "home": "references/voice/architecture.md#The slum that outlasts the submarines"
+        },
+        {
+          "id": "N54",
+          "episode": "asian-state",
+          "locator": "Ch. V, L728–738",
+          "role": "support",
+          "claim": "The hardest evidence of a founder’s achievement may be the governing party’s peaceful loss of office.",
+          "home": "references/framework/decisions.md#When an autocrat might have succeeded"
+        },
+        {
+          "id": "N55",
+          "episode": "asian-state",
+          "locator": "Ch. V, L732–738",
+          "role": "support",
+          "claim": "Authoritarian capitalism may erode the terms of popular acquiescence even when it prospers.",
+          "home": "references/framework/mechanisms.md#The exhaustion of a bargain based on growth"
+        }
+      ]
+    },
+    {
+      "title": "Balkan Ghosts",
+      "by": "Robert D. Kaplan",
+      "edition": "BG, English 1993, ISBN 0-312-08701-2 (L70–77)",
+      "file": "Balkan-ghosts-Robert-D-Kaplan.md",
+      "sha256": "7644a076d6f7eaecfff687bea46492147ede4a736fb7d669b01fa258bb8a31a8",
+      "lines": 5045,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Seven-work baseline, matching source digest",
+      "limits": "Severe OCR damage. Only recoverable scenes and their force inform content and narrative choices. No close cadence from this file.",
+      "contributions": [
+        {
+          "id": "O01",
+          "episode": "armies-and-frontiers",
+          "locator": "Ch. 1, L619–653",
+          "role": "support",
+          "claim": "A collective symbol may outlive its political use or acquire a rival.",
+          "home": "references/framework/lenses.md#What an image holds in common"
+        },
+        {
+          "id": "O02",
+          "episode": "armies-and-frontiers",
+          "locator": "Ch. 2, L821–1028",
+          "role": "support",
+          "claim": "Memory can be organized around a place and made available for mobilization.",
+          "home": "references/framework/mechanisms.md#From a defeat to a political claim"
+        },
+        {
+          "id": "O03",
+          "episode": "macedonian-claims",
+          "locator": "Ch. 3, L1108, 1239–1249 and 1335",
+          "role": "support",
+          "claim": "Take several prior identifications of Macedonia to the same scene.",
+          "home": "references/framework/inquiry.md#When the archive takes sides"
+        },
+        {
+          "id": "O04",
+          "episode": "O04",
+          "locator": "Ch. 4, L1425–1443",
+          "role": "other speaker",
+          "cue": "Djilas on the Yugoslav opening",
+          "claim": "An opposition to central rule can conceal competing assertions of nationality.",
+          "home": "references/framework/inquiry.md#Whose emancipation"
+        },
+        {
+          "id": "O05",
+          "episode": "O05",
+          "locator": "Bucovina, L2060–2082",
+          "role": "support",
+          "claim": "A sacred image changes historical scale within a single wall.",
+          "home": "references/voice/architecture.md#Where to put the Last Judgment"
+        },
+        {
+          "id": "O06",
+          "episode": "O06",
+          "locator": "Transylvania and the Banat, L2516–2622",
+          "role": "support",
+          "claim": "A family’s route to security can dissolve the order it leaves behind.",
+          "home": "references/framework/mechanisms.md#A liberation that empties a province"
+        },
+        {
+          "id": "O07",
+          "episode": "O07",
+          "locator": "Bulgaria, L2929–3002",
+          "role": "other speaker",
+          "cue": "Guillermo’s revised story",
+          "claim": "An admission can bring the compromised witness closer.",
+          "home": "references/voice/stance.md#The gift of a tiger skin"
+        },
+        {
+          "id": "O08",
+          "episode": "O08",
+          "locator": "Greece, L3265, 3352 and 3471",
+          "role": "support",
+          "claim": "An alliance and a civilizational affiliation answer different questions.",
+          "home": "references/framework/lenses.md#Greece on several maps"
+        },
+        {
+          "id": "O09",
+          "episode": "O09",
+          "locator": "Opening of the journey, L456–487",
+          "role": "support",
+          "claim": "Let an earlier description complicate what the writer actually meets.",
+          "home": "references/voice/architecture.md#An earlier traveler on the road"
+        }
+      ]
+    },
+    {
+      "title": "Earning the Rockies",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2017 · English · e-book ISBN 9780399588235",
+      "file": "Earning the Rockies.md",
+      "sha256": "ee06d8d2e6cb676097be6c3e70dbee343f33d9600365afc41971fb432f8b5ffd",
+      "lines": 1773,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Stegner’s account of Powell, the traveler’s comparison and a counterfactual about settlement have different evidentiary force.",
+      "contributions": [
+        {
+          "id": "N35",
+          "episode": "western-aridity",
+          "locator": "Invocation, L143 and epilogue, L1266–1270",
+          "role": "support",
+          "claim": "The material basis of power also reveals the narrow margin for waste.",
+          "home": "references/framework/decisions.md#The hundredth meridian and commitments abroad"
+        },
+        {
+          "id": "N36",
+          "episode": "western-aridity",
+          "locator": "Epilogue, L1266–1270",
+          "role": "support",
+          "claim": "One physical progression can carry a policy judgment to its end.",
+          "home": "references/voice/texture.md#A shrinking margin"
+        },
+        {
+          "id": "N56",
+          "episode": "western-aridity",
+          "locator": "Ch. IV, L782–792",
+          "role": "support",
+          "claim": "The order of settlement can affect the form of government.",
+          "home": "references/framework/mechanisms.md#How the survey made a bureaucracy"
+        }
+      ]
+    },
+    {
+      "title": "Eastward to Tartary",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Vintage Departures, 2001 · English · e-book ISBN 9780804153478",
+      "file": "Eastward to Tartary.md",
+      "sha256": "0337702685479606dc359c709d3024c8ea077b40b6cbe3af1148c6a641301e4a",
+      "lines": 3443,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Publication follows the journey. The return to Bulgaria dates its correction. Gilad’s contemporary concern is his own. The villa’s guest is unknown.",
+      "contributions": [
+        {
+          "id": "N21",
+          "episode": "N21",
+          "locator": "Ch. 8, pp. 75–77, L793–809",
+          "role": "revision",
+          "cue": "Bulgaria, 2000",
+          "claim": "A new visit can unsettle the opposition between democrats and racketeers.",
+          "home": "references/framework/inquiry.md#Revisit both sides of the contrast"
+        },
+        {
+          "id": "N22",
+          "episode": "N22",
+          "locator": "Ch. 28, L2647–2657",
+          "role": "support",
+          "claim": "A government can lack the domestic room to concede even when leaders can see the bargain.",
+          "home": "references/framework/mechanisms.md#Majorities too precarious for peace"
+        },
+        {
+          "id": "N57",
+          "episode": "sepphoris",
+          "locator": "Ch. 18, pp. 197–200, L1631–1659",
+          "role": "support",
+          "claim": "Collaboration with imperial power could preserve the institutions that sustain a distinctive faith.",
+          "home": "references/framework/mechanisms.md#Accommodation and the survival of a religion"
+        },
+        {
+          "id": "N58",
+          "episode": "sepphoris",
+          "locator": "Ch. 18, L1643–1659",
+          "role": "other speaker",
+          "cue": "Netzer and Weiss on the villa, Gilad on religious practice",
+          "claim": "An unanswerable question can open a serious contemporary quarrel.",
+          "home": "references/voice/architecture.md#A guest in a Roman villa"
+        }
+      ]
+    },
+    {
+      "title": "Hog Pilots",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Vintage Departures, 2008 · English · e-book ISBN 9780307472694",
+      "file": "Hog Pilots, Blue Water Grunts.md",
+      "sha256": "6e1f431af46e0c05ec824619aff1b38e22318b7504693f21963af800bb6f94c5",
+      "lines": 4943,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Reported military life and a borrowed distinction from Stokesbury. Do not derive an oral register from the officers’ speech.",
+      "contributions": [
+        {
+          "id": "N27",
+          "episode": "iraq-decision",
+          "locator": "Prologue, L211–223",
+          "role": "support",
+          "claim": "Distinguish prevention from the force needed after the decision to occupy.",
+          "home": "references/framework/decisions.md#When a small presence is inadequate"
+        },
+        {
+          "id": "N28",
+          "episode": "N28",
+          "locator": "On a Navy destroyer, L1007–1021",
+          "role": "support",
+          "claim": "A planned deployment can become emergency access.",
+          "home": "references/framework/mechanisms.md#Disaster relief and the uses of readiness"
+        },
+        {
+          "id": "N29",
+          "episode": "N29",
+          "locator": "Afterword, L3715–3725",
+          "role": "other speaker",
+          "cue": "Stokesbury’s distinction and its application",
+          "claim": "A democracy can be intensely informed about suffering without sharing a war’s purpose.",
+          "home": "references/framework/lenses.md#The war that is neither remote nor national"
+        },
+        {
+          "id": "N59",
+          "episode": "N59",
+          "locator": "Algeria, L1933–1941",
+          "role": "support",
+          "claim": "Look behind the prestige of a profession for a different education in local circumstances.",
+          "home": "references/framework/inquiry.md#Who is close to the people of another country"
+        }
+      ]
+    },
+    {
+      "title": "Imperial Grunts",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2005 · English · e-book ISBN 9780307278500",
+      "file": "Imperial Grunts.md",
+      "sha256": "1327260816b3fb7fff0bbb9cf2ad66cf8534a6bc0eb8fd92a86f27c7f07fb969",
+      "lines": 5095,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Time and jurisdiction differ across postings. The observer’s judgments of the camps are distinct from the servicemen’s views.",
+      "contributions": [
+        {
+          "id": "N25",
+          "episode": "N25",
+          "locator": "Prologue, L227–241",
+          "role": "support",
+          "claim": "A succession of defensive acquisitions can create a larger exposure.",
+          "home": "references/framework/mechanisms.md#Security at home and the accretion of empire"
+        },
+        {
+          "id": "N26",
+          "episode": "N26",
+          "locator": "Epilogue, L3990–3996",
+          "role": "support",
+          "claim": "Repeated deixis makes a geographically remote place intimate.",
+          "home": "references/voice/texture.md#Here, in the interior"
+        },
+        {
+          "id": "N60",
+          "episode": "zamboanga",
+          "locator": "Ch. IV, L1628–1636",
+          "role": "support",
+          "claim": "An institutional contrast inside a city can help explain the attraction of military government.",
+          "home": "references/framework/mechanisms.md#The prestige of a parade ground"
+        },
+        {
+          "id": "N61",
+          "episode": "zamboanga",
+          "locator": "Ch. IV, L1634–1638",
+          "role": "support",
+          "claim": "A complaint about dinner can carry a precise irony about an institution.",
+          "home": "references/voice/texture.md#The fruit from Okinawa"
+        }
+      ]
+    },
+    {
+      "title": "In Europe’s Shadow",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2016 · English · e-book ISBN 9780812996821",
+      "file": "In Europe’s Shadow.md",
+      "sha256": "c34f1b2c97249e186f777bc3a9fbc13553090786a71b68d1e8f87db35e5f9359",
+      "lines": 2944,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "A later Romanian account can revise an earlier ranking. Eliade’s account has its own program and some disputed particulars.",
+      "contributions": [
+        {
+          "id": "N37",
+          "episode": "romanian-border",
+          "locator": "Ch. VIII, L1676–1694",
+          "role": "support",
+          "claim": "An apparent historical ranking can reverse even when the physical exposure persists.",
+          "home": "references/framework/inquiry.md#Date the dispatch before forecasting from it"
+        },
+        {
+          "id": "N38",
+          "episode": "romanian-border",
+          "locator": "Ch. VIII, L1692–1700",
+          "role": "support",
+          "claim": "An impersonal legal order can change the terms on which a minority lives.",
+          "home": "references/framework/mechanisms.md#What Europe meant downstream"
+        },
+        {
+          "id": "N62",
+          "episode": "N62",
+          "locator": "Ch. III, L716–732",
+          "role": "dissent",
+          "cue": "Limits of Eliade’s providential account",
+          "claim": "Separate a compelling cultural conjunction from a claim about who saved a civilization.",
+          "home": "references/framework/inquiry.md#What is true in a national myth"
+        }
+      ]
+    },
+    {
+      "title": "Mediterranean Winter",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Vintage Departures, 2005 · English · e-book ISBN 9781588361486",
+      "file": "Mediterranean Winter.md",
+      "sha256": "0bb15349d4884d99a4265aa0c5d4f692ba62f4e73163a7066336355e43bbc598",
+      "lines": 1677,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Multiple journeys in one itinerary. Durrell and Byron are quoted travelers, not additional independent journeys by the narrator.",
+      "contributions": [
+        {
+          "id": "N23",
+          "episode": "N23",
+          "locator": "Preface, L119–125 and ch. 1, L204–216",
+          "role": "support",
+          "claim": "The organizing truth of a literary journey can differ from its chronology.",
+          "home": "references/framework/lenses.md#Memory and the itinerary"
+        },
+        {
+          "id": "N24",
+          "episode": "N24",
+          "locator": "Ch. 15, L1463–1477",
+          "role": "support",
+          "claim": "Move from fatigue to weather to a precisely limited admiration.",
+          "home": "references/voice/texture.md#The temperature of an ending"
+        },
+        {
+          "id": "N63",
+          "episode": "durrell",
+          "locator": "Ch. 13, pp. 187–191, L1193–1211",
+          "role": "support",
+          "claim": "A writer’s attention to beauty and capacity to perceive a political danger can be related without coinciding.",
+          "home": "references/framework/lenses.md#The political knowledge of an aesthete"
+        },
+        {
+          "id": "N64",
+          "episode": "durrell",
+          "locator": "Ch. 13, pp. 189–190, L1201–1205",
+          "role": "other speaker",
+          "cue": "Durrell’s account as read in the journey",
+          "claim": "Insecurity can corrode the ordinary trust on which public authority depends.",
+          "home": "references/framework/mechanisms.md#Civil liberty without a political voice"
+        }
+      ]
+    },
+    {
+      "title": "Monsoon",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2010 · English · e-book ISBN 9780679604051",
+      "file": "Monsoon.md",
+      "sha256": "ebc740324b7101d75c8edf71ebae6dba62f59bb7b972e8e07b67aa72c1e50210",
+      "lines": 5340,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Named interlocutors and policy hopes in a regional study published in 2010. No automatic projection of governance or balances.",
+      "contributions": [
+        {
+          "id": "N30",
+          "episode": "N30",
+          "locator": "Ch. 16, L2394–2404",
+          "role": "support",
+          "claim": "Trace globalization between non-Western economies through a material dependence.",
+          "home": "references/framework/mechanisms.md#An ocean joining the rest to the rest"
+        },
+        {
+          "id": "N31",
+          "episode": "N31",
+          "locator": "Ch. 16, L2461–2473",
+          "role": "support",
+          "claim": "The same partial authority can sustain a predatory business and offer leverage over it.",
+          "home": "references/framework/inquiry.md#Where an act at sea is organized"
+        },
+        {
+          "id": "N65",
+          "episode": "N65",
+          "locator": "Ch. 17, L2525–2537",
+          "role": "other speaker",
+          "cue": "Sheriff and Mohammed on Zanzibar",
+          "claim": "Watch the circulation of investment and protection around an election.",
+          "home": "references/framework/inquiry.md#When does a ballot become a test of danger"
+        },
+        {
+          "id": "N66",
+          "episode": "N66",
+          "locator": "Ch. 17, L2585–2593",
+          "role": "support",
+          "claim": "A power defending a trade route also answers to those making a living along it.",
+          "home": "references/framework/decisions.md#The audience that can confer legitimacy"
+        }
+      ]
+    },
+    {
+      "title": "Soldiers of God",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Vintage, 2001 · English · e-book ISBN 9780307546982",
+      "file": "Soldiers of God.md",
+      "sha256": "eb2db937f73403126bd28bfab01b65d587d3b1af9405926482bbb5a01faf321a",
+      "lines": 2099,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "Original epilogue and 2001 introduction and extension distinguished. Historical group rhetoric is not carried into universal claims.",
+      "contributions": [
+        {
+          "id": "N07",
+          "episode": "cold-war-end",
+          "locator": "Introduction, L119–139",
+          "role": "support",
+          "claim": "A guerrilla coalition could deny control to an occupier and fail to govern afterward.",
+          "home": "references/framework/mechanisms.md#Winning a war and losing the monopoly of force"
+        },
+        {
+          "id": "N08",
+          "episode": "cold-war-end",
+          "locator": "Introduction, L129–135",
+          "role": "support",
+          "claim": "The last war can make deference seem like knowledge.",
+          "home": "references/framework/inquiry.md#Whose expertise has been borrowed"
+        },
+        {
+          "id": "N09",
+          "episode": "cold-war-end",
+          "locator": "Introduction, L123–149",
+          "role": "revision",
+          "cue": "2001 introduction",
+          "claim": "Retrospective self-correction leaves an uncertain identification uncertain.",
+          "home": "references/voice/stance.md#A story missed in plain sight"
+        },
+        {
+          "id": "N10",
+          "episode": "N10",
+          "locator": "Original epilogue, L1726–1740",
+          "role": "support",
+          "claim": "A near miss, a small material act and an uninterested audience make distance intelligible.",
+          "home": "references/voice/architecture.md#Two distances from the same war"
+        },
+        {
+          "id": "N11",
+          "episode": "N11",
+          "locator": "Ch. 7, L1892–1900",
+          "role": "support",
+          "claim": "Concede a need without accepting the speaker’s political reading.",
+          "home": "references/voice/texture.md#An interruption short of assent"
+        },
+        {
+          "id": "N67",
+          "episode": "cold-war-end",
+          "locator": "Ch. 1, L402–432",
+          "role": "dissent",
+          "cue": "The objection from a Peshawar correspondent and its limit",
+          "claim": "Examine the filters on both admiration and suspicion before comparing reputations.",
+          "home": "references/framework/inquiry.md#The cost of reaching a hero"
+        }
+      ]
+    },
+    {
+      "title": "Surrender or Starve",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Vintage, 2003 · English · e-book ISBN 9780307547682",
+      "file": "Surrender or Starve.md",
+      "sha256": "5520818fe576568e8b8fda6dc709e7e86ebbf07e387b50f0cfc12674c8cc25dd",
+      "lines": 1504,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "1988 intervention, 2003 foreword and December 2002 postscript distinguished. Vallely reports the convoy episode.",
+      "contributions": [
+        {
+          "id": "N01",
+          "episode": "N01",
+          "locator": "Original preface, L94–104",
+          "role": "support",
+          "claim": "A polemical remedy has an announced point of view.",
+          "home": "references/voice/stance.md#Openly redressing a lopsided report"
+        },
+        {
+          "id": "N02",
+          "episode": "food-and-regime",
+          "locator": "Foreword, L116–120 and ch. 5, L1104–1110",
+          "role": "support",
+          "claim": "Control over food and settlement can make a natural shortage politically selective.",
+          "home": "references/framework/mechanisms.md#How drought becomes a weapon"
+        },
+        {
+          "id": "N03",
+          "episode": "food-and-regime",
+          "locator": "Ch. 5, L1104–1110",
+          "role": "support",
+          "claim": "Immediate survival and the longer life of a predatory regime may be purchased together.",
+          "home": "references/framework/decisions.md#What relief leaves intact"
+        },
+        {
+          "id": "N04",
+          "episode": "beida",
+          "locator": "Ch. 5, L1168–1182",
+          "role": "other speaker",
+          "cue": "Paul Vallely’s report",
+          "claim": "Reconstruct a failed delivery beyond the truck and the official receipt.",
+          "home": "references/framework/inquiry.md#The grain already in the store"
+        },
+        {
+          "id": "N05",
+          "episode": "beida",
+          "locator": "Ch. 5, L1168–1182",
+          "role": "other speaker",
+          "cue": "Paul Vallely’s report",
+          "claim": "A word in a reported welcome can undo the apparently decisive journey.",
+          "home": "references/voice/architecture.md#The other food"
+        },
+        {
+          "id": "N06",
+          "episode": "N06",
+          "locator": "Postscript, L1220–1238",
+          "role": "support",
+          "claim": "A wartime leader can misread the openings that peace affords.",
+          "home": "references/framework/decisions.md#When caution becomes a preference for emergency"
+        },
+        {
+          "id": "N68",
+          "episode": "N68",
+          "locator": "Ch. 2, L426–434",
+          "role": "support",
+          "claim": "A territory can be essential to a political center and acquire a distinct history of its own.",
+          "home": "references/framework/lenses.md#Indispensable and apart"
+        }
+      ]
+    },
+    {
+      "title": "The Arabists",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · The Free Press, 1995 · English · e-book ISBN 9781439108703",
+      "file": "The Arabists.md",
+      "sha256": "a19b276db7415e09aa42f7e2935516822e3e3cd743f894a7a60048049db8d04b",
+      "lines": 4726,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "1995 paperback preface qualifies the original diagnosis. Reported speech stays with the identified officials.",
+      "contributions": [
+        {
+          "id": "N12",
+          "episode": "iraq-bureau",
+          "locator": "Paperback preface, L145–165",
+          "role": "revision",
+          "cue": "1995 paperback preface",
+          "claim": "Compare dissent across bureaus before locating failure in one official.",
+          "home": "references/framework/inquiry.md#The absent revolt in an expert service"
+        },
+        {
+          "id": "N13",
+          "episode": "diplomatic-access",
+          "locator": "Ch. 15, L2594–2606",
+          "role": "support",
+          "claim": "Assess a specialist’s access separately from the specialist’s strategic imagination.",
+          "home": "references/framework/decisions.md#Diplomacy in an interval of possibility"
+        },
+        {
+          "id": "N14",
+          "episode": "diplomatic-access",
+          "locator": "Ch. 15, L2604–2606",
+          "role": "other speaker",
+          "cue": "Chas Freeman and Talcott Seelye",
+          "claim": "Freeman describes the price of immersion.",
+          "home": "references/voice/stance.md#The strongest objection from inside the profession"
+        },
+        {
+          "id": "N15",
+          "episode": "diplomatic-access",
+          "locator": "Ch. 15, L2612–2622",
+          "role": "support",
+          "claim": "Greater contact with headquarters can diminish contact with the host country.",
+          "home": "references/framework/mechanisms.md#The embassy that reproduces Washington"
+        },
+        {
+          "id": "N51",
+          "episode": "iraq-bureau",
+          "locator": "Ch. 14, L2490–2502",
+          "role": "support",
+          "claim": "Information can reach a capital without acquiring a patron capable of changing policy.",
+          "home": "references/framework/mechanisms.md#The warning no one has time to carry"
+        },
+        {
+          "id": "N69",
+          "episode": "N69",
+          "locator": "Ch. 2, L486–502",
+          "role": "support",
+          "claim": "Foreign schools could diffuse the idea of national sovereignty while aggravating disagreement about which nation existed.",
+          "home": "references/framework/mechanisms.md#Two colleges, two Lebanons"
+        }
+      ]
+    },
+    {
+      "title": "The Ends of the Earth",
+      "by": "Robert D. Kaplan",
+      "edition": "Edition Vintage Departures, 1997 · eBook ISBN 9780804153485",
+      "file": "The Ends of the Earth.md",
+      "sha256": "c663a15036be41fb555592f11a13efcaeb101d86cadb8cb0943fc26d68d8d7e5",
+      "lines": 5908,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Earlier collection, missing from the seven-work baseline",
+      "limits": "The chapter’s page markers stay subordinate to the supplied text. Rishi Valley and the later discussion are one example. Waterbury rebuts a premise.",
+      "contributions": [
+        {
+          "id": "N16",
+          "episode": "rishi-valley",
+          "locator": "Ch. 24, pp. 366–368, L4432–4464",
+          "role": "support",
+          "claim": "A small experiment reveals the social supports omitted by a technical explanation.",
+          "home": "references/framework/inquiry.md#Who made the landscape work"
+        },
+        {
+          "id": "N17",
+          "episode": "rishi-valley",
+          "locator": "Ch. 24, p. 368, L4456–4464",
+          "role": "other speaker",
+          "cue": "Naidu’s interruption",
+          "claim": "Preserve the correction, the physical support and the resulting doubt.",
+          "home": "references/voice/architecture.md#When the subject corrects the metaphor"
+        },
+        {
+          "id": "N18",
+          "episode": "rishi-valley",
+          "locator": "Ch. 29, pp. 436–438, L5194–5218",
+          "role": "support",
+          "claim": "An eventual solution can arrive too late for the crisis being diagnosed.",
+          "home": "references/framework/mechanisms.md#The interval between ruin and ingenuity"
+        },
+        {
+          "id": "N70",
+          "episode": "hydraulic-order",
+          "locator": "Ch. 4, pp. 94–100, L1441–1453 and L1491–1497",
+          "role": "dissent",
+          "cue": "Waterbury’s challenge to Wittfogel and its aftermath",
+          "claim": "Retain what a strong historical hypothesis can direct the eye toward after its necessity fails.",
+          "home": "references/framework/inquiry.md#A theory demoted to a question"
+        },
+        {
+          "id": "N71",
+          "episode": "hydraulic-order",
+          "locator": "Ch. 4, p. 100, L1491–1497",
+          "role": "support",
+          "claim": "A single adverb can let the air out of a grand speculation.",
+          "home": "references/voice/texture.md#The missing rucksack"
+        }
+      ]
+    },
+    {
+      "title": "The Good American",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2021 · English · e-book ISBN 9780525512325",
+      "file": "The Good American.md",
+      "sha256": "4059bfc1a78fb22f27c2928b89489eb80b69b363b0df88706fb2d05c47466a77",
+      "lines": 7128,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "A reported life drawing on retrospective interviews. Keep Gersony, Bunch, Schieck and their informants separate. No independent verification of the Rwanda allegation here.",
+      "contributions": [
+        {
+          "id": "N39",
+          "episode": "gersony-mozambique",
+          "locator": "Ch. 8, L2173–2215 and L2351–2357",
+          "role": "other speaker",
+          "cue": "Gersony’s Mozambique inquiry",
+          "claim": "Confidence comes from the conditions of interview and independent convergence.",
+          "home": "references/framework/inquiry.md#Independent witnesses in a refugee camp"
+        },
+        {
+          "id": "N40",
+          "episode": "N40",
+          "locator": "Ch. 11, L3511–3527",
+          "role": "other speaker",
+          "cue": "Gersony’s 1994 assessment",
+          "claim": "Distinguish the finding, its scale and the inference that embarrasses an institution.",
+          "home": "references/framework/inquiry.md#Evidence that threatens the investigator"
+        },
+        {
+          "id": "N41",
+          "episode": "gersony-career",
+          "locator": "Epilogue, L5852–5858",
+          "role": "support",
+          "claim": "Humanitarian fieldwork changes the standard by which national interest is judged.",
+          "home": "references/framework/decisions.md#The public purpose of an obscure career"
+        },
+        {
+          "id": "N42",
+          "episode": "gersony-career",
+          "locator": "Epilogue, L5852–5858",
+          "role": "support",
+          "claim": "Change the scale of a biography twice and preserve the subject’s own ambition.",
+          "home": "references/voice/architecture.md#Bringing a life back from national history"
+        },
+        {
+          "id": "N49",
+          "episode": "gersony-career",
+          "locator": "Epilogue, L5852–5858",
+          "role": "support",
+          "claim": "Repetition can reveal an emotion kept out of an official performance.",
+          "home": "references/voice/texture.md#One noun under increasing pressure"
+        },
+        {
+          "id": "N72",
+          "episode": "guatemala-roofs",
+          "locator": "Ch. 2, pp. 40–44, L647–673",
+          "role": "other speaker",
+          "cue": "Bunch’s diagnosis, Gersony’s project and Schieck’s qualification",
+          "claim": "Relief should preserve a working market where local income depends on it and reach people unable to buy.",
+          "home": "references/framework/decisions.md#What survived the earthquake"
+        },
+        {
+          "id": "N73",
+          "episode": "guatemala-roofs",
+          "locator": "Ch. 2, pp. 42–45, L659–689",
+          "role": "support",
+          "claim": "National influence, project completion and the independence of beneficiaries can pull in different directions.",
+          "home": "references/framework/mechanisms.md#When successful assistance threatens a patron"
+        }
+      ]
+    },
+    {
+      "title": "The Loom of Time",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2023 · English · e-book ISBN 9780593242803",
+      "file": "The Loom of Time.md",
+      "sha256": "c8f6b05d50d3a0a66e77338c6f82b00522455f8d593e497a55d25f6fc9f921a9",
+      "lines": 7068,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "The 1996 Observer article is available as quoted in the epilogue. Lattimore supplies the visual comparison. Syria belongs to the moment described.",
+      "contributions": [
+        {
+          "id": "N43",
+          "episode": "iraq-decision",
+          "locator": "Epilogue, L2925–2933",
+          "role": "revision",
+          "cue": "2023 reckoning with Iraq",
+          "claim": "An accurate warning on paper did not modify a choice.",
+          "home": "references/framework/inquiry.md#The warning its writer could not inhabit"
+        },
+        {
+          "id": "N44",
+          "episode": "loom-epilogue",
+          "locator": "Epilogue, L2933–2941",
+          "role": "support",
+          "claim": "The attainable alternative to arbitrary rule can be consultation before elections.",
+          "home": "references/framework/decisions.md#Consultation and the price of order"
+        },
+        {
+          "id": "N45",
+          "episode": "loom-epilogue",
+          "locator": "Epilogue, L2939–2941",
+          "role": "other speaker",
+          "cue": "Lattimore’s scene",
+          "claim": "Measure the visual interval and change the historical scale.",
+          "home": "references/voice/architecture.md#Two paces across centuries"
+        },
+        {
+          "id": "N74",
+          "episode": "N74",
+          "locator": "Ch. 1, L293–313",
+          "role": "support",
+          "claim": "The injury inflicted by a colonial power and the political vacuum after its departure can both matter.",
+          "home": "references/framework/lenses.md#What succeeded an empire"
+        }
+      ]
+    },
+    {
+      "title": "The Coming Anarchy",
+      "by": "Robert D. Kaplan",
+      "edition": "CA, English collection, 2000 imprint (L3)",
+      "file": "The-Coming-Anarchy-Shattering-the-Dreams-of-the-Post-Cold-War-Robert-D-Kaplan.md",
+      "sha256": "3a88203c78db705461f3fe03640fd15db8ae756199541d25cdb55d5d3c9a30c0",
+      "lines": 1300,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Seven-work baseline, matching source digest",
+      "limits": "Earlier essays and reports. The issue date, later volume and date of current use differ. Broken words limit verbal precision.",
+      "contributions": [
+        {
+          "id": "O10",
+          "episode": "west-africa-report",
+          "locator": "Title essay, L43–89 and L431",
+          "role": "support",
+          "claim": "Capacity can fall behind demand even as the rate of population growth falls.",
+          "home": "references/framework/mechanisms.md#Where the margin of subsistence narrows"
+        },
+        {
+          "id": "O11",
+          "episode": "O11",
+          "locator": "Title essay, L167–187",
+          "role": "dissent",
+          "cue": "Ajami’s objection and the essay’s reply",
+          "claim": "A correction to Huntington can leave a less reassuring strategic situation.",
+          "home": "references/framework/inquiry.md#The objection that makes the danger greater"
+        },
+        {
+          "id": "O12",
+          "episode": "O12",
+          "locator": "Title essay, L235–261",
+          "role": "support",
+          "claim": "Jurisdiction, commerce, coercion and cultural affiliation can form several different territories.",
+          "home": "references/framework/lenses.md#The state of the frontier"
+        },
+        {
+          "id": "O13",
+          "episode": "west-africa-report",
+          "locator": "Title essay, L337",
+          "role": "support",
+          "claim": "Change the news by synchronizing two places.",
+          "home": "references/voice/architecture.md#What the aircraft was approaching"
+        },
+        {
+          "id": "O14",
+          "episode": "democracy-essay",
+          "locator": "Was Democracy Just a Moment, L341–370 and L435–475",
+          "role": "support",
+          "claim": "An election can ratify power accumulated outside the formal constitution.",
+          "home": "references/framework/mechanisms.md#The election and the result"
+        },
+        {
+          "id": "O15",
+          "episode": "O15",
+          "locator": "Idealism Won’t Stop Mass Murder, L555–579",
+          "role": "support",
+          "claim": "Specify what could interrupt the machinery of killing.",
+          "home": "references/framework/decisions.md#The instruments a humane end may require"
+        },
+        {
+          "id": "O16",
+          "episode": "O16",
+          "locator": "Gibbon, L619–657",
+          "role": "support",
+          "claim": "Distrust the prejudice without forfeiting the range of vision.",
+          "home": "references/voice/stance.md#The historian’s distance"
+        },
+        {
+          "id": "O17",
+          "episode": "O17",
+          "locator": "Proportionalism, L686–708",
+          "role": "support",
+          "claim": "A limited good may deserve priority over a dramatic change of regime.",
+          "home": "references/framework/decisions.md#A humane engagement that can last"
+        },
+        {
+          "id": "O18",
+          "episode": "O18",
+          "locator": "Kissinger and Metternich, L710–878",
+          "role": "support",
+          "claim": "The value of an arrangement includes what might follow its destruction.",
+          "home": "references/framework/lenses.md#An order worth saving"
+        },
+        {
+          "id": "O19",
+          "episode": "O19",
+          "locator": "Conrad, L913–925",
+          "role": "support",
+          "claim": "Technical success can enlarge the prize in a political struggle.",
+          "home": "references/framework/mechanisms.md#The mine that succeeds"
+        },
+        {
+          "id": "O20",
+          "episode": "O20",
+          "locator": "Closing essay, L945–1031",
+          "role": "support",
+          "claim": "Close by letting each image hold the other to account.",
+          "home": "references/voice/architecture.md#Two monuments"
+        },
+        {
+          "id": "O47",
+          "episode": "kissinger-vietnam",
+          "locator": "Kissinger and Metternich, L825–863",
+          "role": "support",
+          "claim": "A plausible reputational gain in another theater cannot by itself justify extending a war.",
+          "home": "references/framework/decisions.md#The price of making a threat believable"
+        }
+      ]
+    },
+    {
+      "title": "Marco Polo’s World",
+      "by": "Robert D. Kaplan",
+      "edition": "MP, English 2018 collection, prior audit MP and contents L1–14",
+      "file": "The-Return-of-Marco-Polos-World-War-Strategy-and-American-Interests-in-the-Twent.md",
+      "sha256": "0fb6cce518cd224973fa9c8dc448cab88b301cb8a11e13a8d668717aac6db6db",
+      "lines": 1142,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Seven-work baseline, matching source digest",
+      "limits": "Individual essays are earlier. Copy has damaged initial letters and soft hyphens. Read syntax only from legible stretches.",
+      "contributions": [
+        {
+          "id": "O48",
+          "episode": "O48",
+          "locator": "Lead essay, L63–89",
+          "role": "support",
+          "claim": "Interaction can make several regions one field of inquiry without uniting their politics.",
+          "home": "references/framework/lenses.md#Where a continent ends"
+        },
+        {
+          "id": "O49",
+          "episode": "O49",
+          "locator": "Darius and the Scythians, L241–249",
+          "role": "support",
+          "claim": "Bring an ancient distance inside an immediate policy question.",
+          "home": "references/voice/architecture.md#The day after Wednesday"
+        },
+        {
+          "id": "O50",
+          "episode": "O50",
+          "locator": "Sea power, L286–346",
+          "role": "support",
+          "claim": "A costly lesson in one theater can consume the means needed in another.",
+          "home": "references/framework/decisions.md#A navy after a land war"
+        },
+        {
+          "id": "O51",
+          "episode": "O51",
+          "locator": "Korea, L354–446",
+          "role": "support",
+          "claim": "A regime’s disappearance would leave rival plans for the society in its place.",
+          "home": "references/framework/inquiry.md#Five different Korean contingencies"
+        },
+        {
+          "id": "O52",
+          "episode": "O52",
+          "locator": "Bud Day, L469–485",
+          "role": "support",
+          "claim": "A public canon can omit the experience on which practitioners draw.",
+          "home": "references/framework/inquiry.md#Read the losing war over the soldier’s shoulder"
+        },
+        {
+          "id": "O53",
+          "episode": "O53",
+          "locator": "Centurions, L545–567",
+          "role": "support",
+          "claim": "Courage requires an authority capable of restraining its abuses.",
+          "home": "references/framework/decisions.md#The use of a frustrated warrior class"
+        },
+        {
+          "id": "O54",
+          "episode": "iraq-decision",
+          "locator": "Counterfactuals and Iraq, L571–579",
+          "role": "revision",
+          "cue": "Reconsideration of support for invasion",
+          "claim": "A later correction deserves credit without acquitting the initial decision.",
+          "home": "references/framework/decisions.md#What the surge could prove"
+        },
+        {
+          "id": "O55",
+          "episode": "O55",
+          "locator": "The wounded, L583–611",
+          "role": "support",
+          "claim": "Sympathy need not reproduce a soldier’s chosen description of himself.",
+          "home": "references/voice/stance.md#Where the civilian ought to part company with the soldier"
+        },
+        {
+          "id": "O56",
+          "episode": "O56",
+          "locator": "Medal of Honor, L615–639",
+          "role": "support",
+          "claim": "A formal honor depends partly on evidence that fighting itself can destroy.",
+          "home": "references/framework/mechanisms.md#What it takes for courage to become visible"
+        },
+        {
+          "id": "O57",
+          "episode": "kissinger-vietnam",
+          "locator": "Kissinger, L643–701",
+          "role": "revision",
+          "cue": "Later portrait after the Metternich essay",
+          "claim": "Disclose the relationship and give both the indictment and the defense historical substance.",
+          "home": "references/voice/stance.md#The friend who once declined an interview"
+        },
+        {
+          "id": "O58",
+          "episode": "democracy-essay",
+          "locator": "Huntington, L705–867",
+          "role": "support",
+          "claim": "New expectations can outpace the organization of authority.",
+          "home": "references/framework/mechanisms.md#The instability of modernization"
+        },
+        {
+          "id": "O59",
+          "episode": "O59",
+          "locator": "Mearsheimer, L871–954",
+          "role": "support",
+          "claim": "Identify a possibility excluded by the explanation one most admires.",
+          "home": "references/framework/inquiry.md#What could discredit a powerful theory"
+        },
+        {
+          "id": "O60",
+          "episode": "trump-election",
+          "locator": "President-elect Trump, L958–966",
+          "role": "support",
+          "claim": "An imprudent extension of an alliance can still create a duty to defend it.",
+          "home": "references/framework/decisions.md#An obligation already incurred"
+        },
+        {
+          "id": "O61",
+          "episode": "trump-election",
+          "locator": "President-elect Trump, L958–966",
+          "role": "support",
+          "claim": "A very short sentence can reject a public description before a long qualification.",
+          "home": "references/voice/texture.md#The abrupt refusal"
+        }
+      ]
+    },
+    {
+      "title": "The Revenge of Geography",
+      "by": "Robert D. Kaplan",
+      "edition": "RG, English 2012, eISBN 978-0-679-60483-9 (L1–14)",
+      "file": "The-Revenge-of-Geography-What-the-Map-Tells-Us-About-Coming-Conflicts-and-the-Ba.md",
+      "sha256": "3912805a45ea17e8ed9da2bd05cd636199820f57e81473420468c147c8650ab2",
+      "lines": 2569,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Seven-work baseline, matching source digest",
+      "limits": "Extracted text has breaks and superscript artifacts. Theorists retain their distinct claims.",
+      "contributions": [
+        {
+          "id": "O33",
+          "episode": "O33",
+          "locator": "Central Europe, L131–169",
+          "role": "support",
+          "claim": "An artificial border can disappear without making the space it enclosed secure.",
+          "home": "references/framework/lenses.md#The country between two systems"
+        },
+        {
+          "id": "O34",
+          "episode": "balkan-analogy",
+          "locator": "Munich and Vietnam, L187–225",
+          "role": "support",
+          "claim": "Choose the precedent by the mechanism of danger and the means actually at hand.",
+          "home": "references/framework/inquiry.md#Put two disasters side by side"
+        },
+        {
+          "id": "O35",
+          "episode": "iraq-supply",
+          "locator": "Kuwait to Fallujah, L225",
+          "role": "support",
+          "claim": "Let the understatement fall after the inventory.",
+          "home": "references/voice/texture.md#A few hundred kilometers"
+        },
+        {
+          "id": "O36",
+          "episode": "O36",
+          "locator": "Aron, L251 and L285–299",
+          "role": "support",
+          "claim": "Inherited limits vary in explanatory power with scale and time.",
+          "home": "references/framework/lenses.md#Probabilistic determinism"
+        },
+        {
+          "id": "O37",
+          "episode": "O37",
+          "locator": "McNeill, L323–333",
+          "role": "support",
+          "claim": "A history of civilizations formed in landscapes must reckon with continuity after displacement.",
+          "home": "references/framework/inquiry.md#The exception within a world history"
+        },
+        {
+          "id": "O38",
+          "episode": "O38",
+          "locator": "Mackinder, Haushofer, Spykman and Mahan, L409–683",
+          "role": "support",
+          "claim": "Recover the strategic disagreement before borrowing the terms.",
+          "home": "references/framework/lenses.md#Heartland, Rimland and ocean"
+        },
+        {
+          "id": "O39",
+          "episode": "O39",
+          "locator": "The crisis of room, L705–771",
+          "role": "support",
+          "claim": "Economic development can bring rivalries within reach of one another.",
+          "home": "references/framework/mechanisms.md#The crisis of room"
+        },
+        {
+          "id": "O40",
+          "episode": "O40",
+          "locator": "Europe, L787–862",
+          "role": "support",
+          "claim": "Accessibility and division can reinforce each other.",
+          "home": "references/framework/mechanisms.md#The sea reaching into Europe"
+        },
+        {
+          "id": "O41",
+          "episode": "O41",
+          "locator": "Russia, L863–1008",
+          "role": "support",
+          "claim": "A search for defensible margins can add new sources of insecurity.",
+          "home": "references/framework/mechanisms.md#The insecurity of an expanding frontier"
+        },
+        {
+          "id": "O42",
+          "episode": "O42",
+          "locator": "China, L1009–1162",
+          "role": "support",
+          "claim": "Security inland and material interests overseas can alter the balance of attention.",
+          "home": "references/framework/mechanisms.md#When a continental power turns to sea"
+        },
+        {
+          "id": "O43",
+          "episode": "O43",
+          "locator": "India and Afghanistan, L1163–1266",
+          "role": "support",
+          "claim": "Test an attractive map of fragmentation against ordinary evidence of a state.",
+          "home": "references/framework/inquiry.md#A buffer with a national life"
+        },
+        {
+          "id": "O44",
+          "episode": "iranian-plateau",
+          "locator": "Iran, L1267–1383",
+          "role": "support",
+          "claim": "Topographic coherence can support influence far beyond the state without carrying every allegiance with it.",
+          "home": "references/framework/mechanisms.md#The reach of the plateau"
+        },
+        {
+          "id": "O45",
+          "episode": "O45",
+          "locator": "Turkey, L1384–1507",
+          "role": "support",
+          "claim": "The land bridge offers several directions, selected by opportunity and political purpose.",
+          "home": "references/framework/mechanisms.md#Which way Anatolia faces"
+        },
+        {
+          "id": "O46",
+          "episode": "O46",
+          "locator": "Braudel, Mexico, and Grand Strategy, L1512–1632",
+          "role": "support",
+          "claim": "A neighbor can shape strategic capacity more profoundly than a distant rival.",
+          "home": "references/framework/decisions.md#The border that belongs in grand strategy"
+        }
+      ]
+    },
+    {
+      "title": "The Tragic Mind",
+      "by": "Robert D. Kaplan",
+      "edition": "TM, English 2023, copyright and catalog L21–27",
+      "file": "The-Tragic-Mind-Fear-Fate-and-the-Burden-of-Power-Robert-D-Kaplan.md",
+      "sha256": "6c9965db933ba58474f224f10d471ce161a79739a78e3ae25e41593baec2ad2b",
+      "lines": 1701,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Seven-work baseline, matching source digest",
+      "limits": "The PDF-derived copy retains line breaks within words. Reported political reception is not a causal demonstration.",
+      "contributions": [
+        {
+          "id": "O76",
+          "episode": "O76",
+          "locator": "Maps and Shakespeare, L151–163",
+          "role": "support",
+          "claim": "Move from the setting of an event to the life capable of redirecting it.",
+          "home": "references/framework/lenses.md#Where the map yields to the person"
+        },
+        {
+          "id": "O77",
+          "episode": "iraq-decision",
+          "locator": "Iraq and the roadblock, L109–133 and L371–377",
+          "role": "revision",
+          "cue": "Iraq after the occupation",
+          "claim": "Test the comparative security of actual lives on either side of a regime change.",
+          "home": "references/framework/inquiry.md#What is meant by order at the roadblock"
+        },
+        {
+          "id": "O78",
+          "episode": "trump-election",
+          "locator": "Dionysus and Apollo, L271–371",
+          "role": "support",
+          "claim": "Containment of collective passion is itself a fragile cultural accomplishment.",
+          "home": "references/framework/mechanisms.md#The danger at the heart of the city"
+        },
+        {
+          "id": "O79",
+          "episode": "balkan-warning",
+          "locator": "Balkan Ghosts, L289–295",
+          "role": "revision",
+          "cue": "Retrospect on the early journey",
+          "claim": "Concede an unintended political effect without claiming knowledge of a president’s mind.",
+          "home": "references/voice/stance.md#Remorse over a book"
+        },
+        {
+          "id": "O80",
+          "episode": "O80",
+          "locator": "Prometheus and Antigone, L419–431 and L491–517",
+          "role": "support",
+          "claim": "The defeated obligation can remain morally compelling after a choice.",
+          "home": "references/framework/decisions.md#The good a decision cannot save"
+        },
+        {
+          "id": "O81",
+          "episode": "shakespeare-pacing",
+          "locator": "Shakespeare, L589–601",
+          "role": "support",
+          "claim": "Look inside deliberation for fear, conscience, appetite and intimate ambition.",
+          "home": "references/framework/inquiry.md#What fills the interval before a decision"
+        },
+        {
+          "id": "O82",
+          "episode": "shakespeare-pacing",
+          "locator": "Shakespeare, L589–595",
+          "role": "support",
+          "claim": "Use an abrupt change of pace to embody a difference in character.",
+          "home": "references/voice/texture.md#The pressure of a name repeated"
+        },
+        {
+          "id": "O83",
+          "episode": "O83",
+          "locator": "Eisenhower, L639–645",
+          "role": "support",
+          "claim": "Constructive pessimism should change what gets done or deliberately left undone.",
+          "home": "references/framework/decisions.md#The achievement that leaves little to see"
+        },
+        {
+          "id": "O84",
+          "episode": "O84",
+          "locator": "Afghanistan, L203, L467–473 and L721",
+          "role": "support",
+          "claim": "Separate a badly managed exit from the more fundamental failure it reveals.",
+          "home": "references/framework/decisions.md#When departure also requires foresight"
+        },
+        {
+          "id": "O85",
+          "episode": "oedipus",
+          "locator": "Oedipus and Tiresias, L835–879 and L909–915",
+          "role": "support",
+          "claim": "A gift for public problem solving can survive almost complete ignorance of oneself.",
+          "home": "references/framework/inquiry.md#The unsolved riddle"
+        },
+        {
+          "id": "O86",
+          "episode": "oedipus",
+          "locator": "Oedipus and the final reflection, L879 and L989–1021",
+          "role": "support",
+          "claim": "Move through shared grief toward a reason to keep watch.",
+          "home": "references/voice/architecture.md#What comes after the bleak sentence"
+        },
+        {
+          "id": "O87",
+          "episode": "O87",
+          "locator": "George H. W. Bush, L1035–1041",
+          "role": "support",
+          "claim": "Judge the exercise of power where an apparently greater triumph was available.",
+          "home": "references/framework/decisions.md#Ambition in the service of restraint"
+        },
+        {
+          "id": "O88",
+          "episode": "balkan-warning",
+          "locator": "Balkan interventions, L1041–1047",
+          "role": "support",
+          "claim": "An unusual interval of strategic freedom limits what an intervention can teach later.",
+          "home": "references/framework/decisions.md#When humanitarian freedom of action existed"
+        }
+      ]
+    },
+    {
+      "title": "Warrior Politics",
+      "by": "Robert D. Kaplan",
+      "edition": "WP, original English hardcover 2001, supplied Vintage text copyright 2002, eISBN 978-1-58836-080-9 (L73–82)",
+      "file": "Warrior-Politics-Robert-D-Kaplan.md",
+      "sha256": "855b3975d06b6a8561b1c67542bae9397b4c324da2f59dd877d2055488d30715",
+      "lines": 1314,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Seven-work baseline, matching source digest",
+      "limits": "Missing ligatures and joined words. Distinguish named philosophical arguments, historical analogies and the essay’s verdicts.",
+      "contributions": [
+        {
+          "id": "O21",
+          "episode": "O21",
+          "locator": "Introduction, L184–188",
+          "role": "support",
+          "claim": "Invite the objection that one’s authorities have been selected.",
+          "home": "references/voice/stance.md#The reader with a different bookshelf"
+        },
+        {
+          "id": "O22",
+          "episode": "O22",
+          "locator": "Churchill’s River War, L260–313",
+          "role": "support",
+          "claim": "A realistic view of constraints can demand an audacious refusal to accommodate.",
+          "home": "references/framework/decisions.md#Resistance and the sense of limits"
+        },
+        {
+          "id": "O23",
+          "episode": "O23",
+          "locator": "Livy, L331–335",
+          "role": "support",
+          "claim": "An extraordinary demand can draw strength from the humdrum performance of government.",
+          "home": "references/framework/mechanisms.md#The ordinary achievements behind patriotic sacrifice"
+        },
+        {
+          "id": "O24",
+          "episode": "O24",
+          "locator": "Sun-Tzu and Thucydides, L368–406",
+          "role": "support",
+          "claim": "Intellectual range and information do different things for a decision.",
+          "home": "references/framework/inquiry.md#The region of uncertainty"
+        },
+        {
+          "id": "O25",
+          "episode": "O25",
+          "locator": "Machiavelli, L440–448",
+          "role": "support",
+          "claim": "Weigh how much violence was used against the public danger actually avoided.",
+          "home": "references/framework/decisions.md#The limit inside effective action"
+        },
+        {
+          "id": "O26",
+          "episode": "O26",
+          "locator": "Polybius and foresight, L486 and L534–539",
+          "role": "support",
+          "claim": "Distinguish the first visible event from the beginning of the danger.",
+          "home": "references/framework/inquiry.md#What could be foreseen"
+        },
+        {
+          "id": "O27",
+          "episode": "O27",
+          "locator": "Hobbes, L545–579",
+          "role": "support",
+          "claim": "Ask first whether fear leaves room for a civil life.",
+          "home": "references/framework/lenses.md#The degree of government"
+        },
+        {
+          "id": "O28",
+          "episode": "O28",
+          "locator": "Malthus, L597–601",
+          "role": "support",
+          "claim": "Separate a false timetable from the possible persistence of a material constraint.",
+          "home": "references/framework/inquiry.md#A warning that keeps returning"
+        },
+        {
+          "id": "O29",
+          "episode": "O29",
+          "locator": "Public morality, L659–663",
+          "role": "support",
+          "claim": "The good sought through office can require conduct troubling in private relations.",
+          "home": "references/framework/lenses.md#A pagan ethic in a Christian history"
+        },
+        {
+          "id": "O30",
+          "episode": "O30",
+          "locator": "The world of Achilles, L695–719",
+          "role": "support",
+          "claim": "Material incentives can be outweighed by anger, belonging and the attractions of violence.",
+          "home": "references/framework/mechanisms.md#The persistence of Achilles"
+        },
+        {
+          "id": "O31",
+          "episode": "O31",
+          "locator": "China and world government, L797–803",
+          "role": "support",
+          "claim": "Rising disorder at the edges can accompany integration among elites.",
+          "home": "references/framework/mechanisms.md#Consolidation and the power to govern"
+        },
+        {
+          "id": "O32",
+          "episode": "O32",
+          "locator": "Tiberius, L827–837",
+          "role": "support",
+          "claim": "Distinguish an achievement of rule from the arrangements for giving it up.",
+          "home": "references/framework/decisions.md#The last years of Tiberius"
+        },
+        {
+          "id": "O89",
+          "episode": "us-commitments",
+          "locator": "Public virtue, L440 and L476",
+          "role": "support",
+          "claim": "A calculation across theaters can justify a rescue as well as rule one out.",
+          "home": "references/framework/decisions.md#The reserves for tomorrow"
+        }
+      ]
+    },
+    {
+      "title": "Waste Land",
+      "by": "Robert D. Kaplan",
+      "edition": "Robert D. Kaplan · Random House, 2025 · English · e-book ISBN 9780593730348",
+      "file": "Waste Land.md",
+      "sha256": "769c0aade304d8ff1e5ce8db6c49e43c6b049f82e15f4f545a2c118920e78833",
+      "lines": 2928,
+      "line_reference": "One-based lines in this source, blank lines included.",
+      "intake": "Second acquisition batch",
+      "limits": "A 2025 essay. Separate a crisis analogy from a historical identity. Limits on what one televised incident establishes survive the interpretation.",
+      "contributions": [
+        {
+          "id": "N46",
+          "episode": "weimar",
+          "locator": "Ch. I, L202–214",
+          "role": "support",
+          "claim": "A political analogy about connected crises does not predict an identical succession of regimes.",
+          "home": "references/framework/lenses.md#Weimar as a problem of scale"
+        },
+        {
+          "id": "N47",
+          "episode": "weimar",
+          "locator": "Ch. III, L810–820 and L956–966",
+          "role": "support",
+          "claim": "Density permits association and intimidation under different conditions.",
+          "home": "references/framework/mechanisms.md#A sidewalk and a crowd"
+        },
+        {
+          "id": "N48",
+          "episode": "weimar",
+          "locator": "Ch. III, L1064–1076",
+          "role": "support",
+          "claim": "The very length of historical vision can qualify a forecast of decline.",
+          "home": "references/voice/architecture.md#A pessimistic book changes its clock"
+        },
+        {
+          "id": "N50",
+          "episode": "weimar",
+          "locator": "Ch. III, L1072–1076",
+          "role": "support",
+          "claim": "Use the change in modal force to distinguish a duty from a forecast.",
+          "home": "references/voice/texture.md#A certainty at the end of a series of doubts"
+        },
+        {
+          "id": "N75",
+          "episode": "asian-state",
+          "locator": "Ch. II, L692–712",
+          "role": "support",
+          "claim": "A revolutionary achievement may depend on refusing a revolutionary timetable.",
+          "home": "references/framework/decisions.md#The time a transformation requires"
+        },
+        {
+          "id": "N76",
+          "episode": "asian-state",
+          "locator": "Ch. II, L712–722",
+          "role": "support",
+          "claim": "A ceremonial incident can show the meaning assigned to a transfer of power while leaving intention uncertain.",
+          "home": "references/framework/inquiry.md#How heavily to lean on a public image"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "baseline_revision": "2dace85e391a23fd2195008df174eb59011996dc",
+  "baseline_runtime_hash": "sha256:4034ea449a2c2ee304934067cb3a2bb1afce1a12d1e9881f1e0d609eb1d1741a",
+  "previous_runtime_hash": "sha256:9baaabd414575cf1442e543a845c3ae2fffbc9ac67979a6a5e3618bc0b1e7851",
+  "content_hash": "sha256:e7ab474828c4f89e8148d39145b7285b99097c8d33b4f73b874e3304907b3ccb",
+  "files": {
+    "SKILL.md": "b38bb28ff032bfbd6cd87c41a986a82f4e458834e12a22f7ad68f1b06f900bb1",
+    "references/framework/decisions.md": "46f35da5b22085464967e825dff96fbf05013fe74acd63eb1bf6e33fa7351259",
+    "references/framework/index.md": "f2af8e065069e235cb8838b88e6f77874fe1d1b7de935de34325a814b3530181",
+    "references/framework/inquiry.md": "a4f19f0146cee8e02fabcf2e923adf0cfe95952e192380b306690f69a46aaabe",
+    "references/framework/lenses.md": "8bf8809e06dfd736fc3f068e929da5d469741ceb741f4774ed43cf41c463302d",
+    "references/framework/mechanisms.md": "cd1718af5c9bae4823eb63817d69f0ea8faa125a4d4eb2ecea8e8c86546fd4af",
+    "references/voice/architecture.md": "ff059226896cf1f5f3624463c8397b61fc74b290745fb28f7bb338cfdbad4e09",
+    "references/voice/index.md": "13557c345323ce9bfa4b173ea2750e1a490f470460225b3b9df14b39935c7e4d",
+    "references/voice/stance.md": "f47758c6ad21ef98178fb004e01484d08c5bc37818b358a7fd6fac9498a8d006",
+    "references/voice/texture.md": "399e50c0bec802c6525c68f6a54e51f9676107cbeed99b25ae17f564057bbd0b"
+  },
+  "historical_paths": {
+    "SKILL.md": "transworld-identity/history/pre-activation/SKILL.md.txt",
+    "references/clusters/1993-balkan-ghosts.md": "transworld-identity/history/pre-fixed/references/clusters/1993-balkan-ghosts.md.txt",
+    "references/clusters/2000-coming-anarchy.md": "transworld-identity/history/pre-fixed/references/clusters/2000-coming-anarchy.md.txt",
+    "references/clusters/2001-warrior-politics.md": "transworld-identity/history/pre-fixed/references/clusters/2001-warrior-politics.md.txt",
+    "references/clusters/2012-revenge-of-geography.md": "transworld-identity/history/pre-fixed/references/clusters/2012-revenge-of-geography.md.txt",
+    "references/clusters/2018-marco-polos-world.md": "transworld-identity/history/pre-fixed/references/clusters/2018-marco-polos-world.md.txt",
+    "references/clusters/2022-adriatic.md": "transworld-identity/history/pre-fixed/references/clusters/2022-adriatic.md.txt",
+    "references/clusters/2023-tragic-mind.md": "transworld-identity/history/pre-fixed/references/clusters/2023-tragic-mind.md.txt",
+    "references/frameworks.md": "transworld-identity/history/pre-activation/references/frameworks.md.txt",
+    "references/voice.md": "transworld-identity/history/pre-activation/references/voice.md.txt"
+  },
+  "assessment_applicability": "historical_only",
+  "reason": "The old audit covers seven works under the former modules. This manifest checks file integrity only. The current source review and recognition use a separate protocol and hashes under transworld-identity."
+}

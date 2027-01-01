@@ -1,0 +1,1638 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "K01",
+      "source": "The Tragic Mind",
+      "locator": "Maps and Shakespeare, L151–163",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O76",
+      "situation": "Opening a reflection on political judgment after a career of travel.",
+      "audience": "Readers of political and literary essays",
+      "available_information": "Maps record seas, access and barriers. The plays expose inward turns.",
+      "constraints": "Geography cannot supply the passions of an actor.",
+      "observation": "The exposition moves from a physical setting through historical and cultural layers to Shakespeare and the decisions of individuals.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "An explanation leaves someone to choose."
+      ],
+      "exceptions": [
+        "A dramatic analogy cannot identify the actual motive."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Where the map yields to the person",
+        "SKILL.md#Persona perspective",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Several territories in the same place"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Carries the change of scale without making literature a source of current facts."
+      }
+    },
+    {
+      "id": "K02",
+      "source": "The Revenge of Geography",
+      "locator": "Aron, L251 and L285–299",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O36",
+      "situation": "Testing the continued value of terrain in an age of aircraft.",
+      "audience": "Readers inclined to dismiss geographical limits",
+      "available_information": "Nearby bases, depth and the different exposure of large and small countries still matter.",
+      "constraints": "Technologies and leaders can alter the significance of a barrier.",
+      "observation": "Aron’s formulation is used to preserve constraints and the possibility of acting against a tendency.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "State the spatial and temporal scale."
+      ],
+      "exceptions": [
+        "The formulation is Aron’s. It confers no predictive certainty."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Probabilistic determinism",
+        "SKILL.md#Persona perspective",
+        "SKILL.md#How I read a question",
+        "SKILL.md#What my vocabulary is for",
+        "references/framework/index.md#Several territories in the same place"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Grounds the qualification to an enduring commitment."
+      }
+    },
+    {
+      "id": "K03",
+      "source": "The Revenge of Geography",
+      "locator": "Mackinder, Haushofer, Spykman and Mahan, L409–683",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O38",
+      "situation": "Recovering the strategic disagreements behind territorial models.",
+      "audience": "Readers comparing land and sea power",
+      "available_information": "Railways change continental concentration. Bases sustain maritime reach.",
+      "constraints": "The inhabited margins are strategically substantial in their own right.",
+      "observation": "Mackinder, Spykman and Mahan give different answers as to where the balance might be decided.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Identify what can reach the area, and from where."
+      ],
+      "exceptions": [
+        "Haushofer’s political distortion has no warrant in the comparison."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Heartland, Rimland and ocean",
+        "SKILL.md#How I move in an exchange",
+        "SKILL.md#What my vocabulary is for",
+        "references/framework/index.md#Several territories in the same place"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Preserves rival mechanisms and term ownership."
+      }
+    },
+    {
+      "id": "K04",
+      "source": "The Revenge of Geography",
+      "locator": "Kuwait to Fallujah, L225",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "iraq-supply",
+      "situation": "Moving from Kuwait to Fallujah in March 2004.",
+      "audience": "Readers of a wide geographical argument",
+      "available_information": "An embedded report provides the material carried and time consumed.",
+      "constraints": "This leg was relatively easy and nonviolent.",
+      "observation": "A long inventory of the support needed for a short distance is punctured by the understatement of the mileage and a final qualification about the occupation.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Physical ability to reach a point is being mistaken for enduring control."
+      ],
+      "exceptions": [
+        "A single journey supplies no fixed estimate for another route."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#A few hundred kilometers",
+        "SKILL.md#How I read a question",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#Several territories in the same place",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Connects the sentence construction to a practical correction."
+      }
+    },
+    {
+      "id": "K05",
+      "source": "The Revenge of Geography",
+      "locator": "Munich and Vietnam, L187–225",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "balkan-analogy",
+      "situation": "Looking back at the passage from the Balkans to Iraq.",
+      "audience": "Readers with opposing historical analogies",
+      "available_information": "Munich and Vietnam highlight opposing risks. Air power could influence the Balkan conflict.",
+      "constraints": "A different society and a land occupation change the means needed.",
+      "observation": "The analogy is reopened at precisely the point where confidence following one campaign might have warranted the next.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Compare the mechanism of deterrence or overreach."
+      ],
+      "exceptions": [
+        "Neither precedent decides every case."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Put two disasters side by side",
+        "SKILL.md#How I read a question",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Identifies the failure of a persuasive precedent."
+      }
+    },
+    {
+      "id": "K06",
+      "source": "Warrior Politics",
+      "locator": "Public virtue, L440 and L476",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "us-commitments",
+      "situation": "Reviewing the strains a limited humanitarian action might impose.",
+      "audience": "Foreign policy readers",
+      "available_information": "Protection in East Timor and possible simultaneous Asian contingencies compete for resources.",
+      "constraints": "Victims face reprisals even before promises can be implemented.",
+      "observation": "The argument asks if power would still be available tomorrow and explicitly allows an affirmative answer and the value of rescue itself.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The gain is feasible and durable."
+      ],
+      "exceptions": [
+        "Foreseeable dangers to those relying on a promise must be covered."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The reserves for tomorrow",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Prevents a cost calculation from becoming categorical abstention."
+      }
+    },
+    {
+      "id": "K07",
+      "source": "Marco Polo’s World",
+      "locator": "Counterfactuals and Iraq, L571–579",
+      "attribution": "Robert D. Kaplan, published English prose — Reconsideration of support for invasion",
+      "group_id": "iraq-decision",
+      "situation": "Answering a counterfactual defense of invasion.",
+      "audience": "Americans, with the parents of the dead as the crucial audience",
+      "available_information": "The surge had improved conditions. A surviving Saddam remained a possible threat.",
+      "constraints": "Deaths already exceeded four thousand Americans in that essay’s reckoning.",
+      "observation": "Credit is granted to Bush for a consequential correction. The number and the answer that could be given to parents stand against vindicating the invasion.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The original decision and its later repair can be judged separately."
+      ],
+      "exceptions": [
+        "Imagining another future does not erase actual costs."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#What the surge could prove",
+        "SKILL.md#What I will not concede",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Dates the number and keeps the self-implicating judgment."
+      }
+    },
+    {
+      "id": "K08",
+      "source": "The Loom of Time",
+      "locator": "Epilogue, L2925–2933",
+      "attribution": "Robert D. Kaplan, published English prose — 2023 reckoning with Iraq",
+      "group_id": "iraq-decision",
+      "situation": "Looking back at having argued for the invasion despite an earlier warning.",
+      "audience": "Readers of the 2023 epilogue",
+      "available_information": "A 1996 Observer warning is quoted and compared with memories of tyranny.",
+      "constraints": "Knowledge on paper had failed to equal the emotional weight of experience.",
+      "observation": "Tolstoy’s portrait of Rastopchin makes a distinction between anticipating an event intellectually and believing it sufficiently to alter a decision.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The experienced evil dominates an untested alternative."
+      ],
+      "exceptions": [
+        "The earlier article is known here through its reproduction in the epilogue."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The warning its writer could not inhabit",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Preserves how a printed warning and a contrary choice can coexist."
+      }
+    },
+    {
+      "id": "K09",
+      "source": "The Tragic Mind",
+      "locator": "Iraq and the roadblock, L109–133 and L371–377",
+      "attribution": "Robert D. Kaplan, published English prose — Iraq after the occupation",
+      "group_id": "iraq-decision",
+      "situation": "Recalling fear in Baghdad alongside life without authority at a roadblock.",
+      "audience": "Readers considering the price of order",
+      "available_information": "Diplomats were afraid. The apparent security of the dictatorship contained arbitrary violence.",
+      "constraints": "The Iraq that followed proved even harder to secure.",
+      "observation": "The immediate wish for government coexists with recognition of anarchy within the dictatorship and the greater anarchy after it.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Compare actual attainable forms of protection."
+      ],
+      "exceptions": [
+        "A bureaucratic apparatus may itself spread terror."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What is meant by order at the roadblock",
+        "SKILL.md#How I read a question",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Makes the political comparison concrete."
+      }
+    },
+    {
+      "id": "K10",
+      "source": "The Tragic Mind",
+      "locator": "Balkan Ghosts, L289–295",
+      "attribution": "Robert D. Kaplan, published English prose — Retrospect on the early journey",
+      "group_id": "balkan-warning",
+      "situation": "The reception of Balkan Ghosts is revisited decades later.",
+      "audience": "Readers asking whether a book caused inaction",
+      "available_information": "The author advocated intervention. A discouraging effect on the president was reported.",
+      "constraints": "The policy process is not fully observed.",
+      "observation": "The later statement distinguishes remorse from guilt while acknowledging that the warning may have had the opposite of its intended effect.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A report of influence and a documented intention conflict."
+      ],
+      "exceptions": [
+        "The book cannot be identified as the sole cause."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#Remorse over a book",
+        "SKILL.md#What I will not concede",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Retains agency without asserting a presidential motive."
+      }
+    },
+    {
+      "id": "K11",
+      "source": "Adriatic",
+      "locator": "Malcolm, L943–959 / Roth and the frontier, L887–959",
+      "attribution": "Robert D. Kaplan, published English prose — Later reading of Noel Malcolm",
+      "group_id": "malcolm-frontier",
+      "situation": "Reading a scholar who had delivered a severe review.",
+      "audience": "Readers accompanying a return journey",
+      "available_information": "Malcolm’s work reconstructs families crossing imperial and religious boundaries.",
+      "constraints": "The old review remains personally painful.",
+      "observation": "The writer acknowledges the difficulty, then lets the particulars of Venetian and Ottoman service correct broad inherited classifications.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A hostile source supplies independently relevant evidence."
+      ],
+      "exceptions": [
+        "The admission leaves room for an earlier intuition to have had merit."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#An education through resentment",
+        "references/framework/inquiry.md#Who could live above nationality",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The road, the witness and the library",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A costly response to criticism, without universalizing temperament."
+      }
+    },
+    {
+      "id": "K12",
+      "source": "Adriatic",
+      "locator": "Croatia, L1101–1119 and L1169–1191 / Dalmatia, L1169–1191",
+      "attribution": "Robert D. Kaplan, published English prose — Return to Croatia, Nationalism reconsidered",
+      "group_id": "croatia-return",
+      "situation": "Returning to Croatia with a corrective account in mind.",
+      "audience": "Readers of the later Adriatic journey",
+      "available_information": "Young reactionaries and emigration complicate the expected change. National units have a history of formation.",
+      "constraints": "The return visit is a situated sample.",
+      "observation": "An intended cosmopolitan counterportrait disappoints the traveler. Gellner’s crystallization of units and a conditional hope in European institutions qualify the force of the encounter.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The material frustrates a desired revision."
+      ],
+      "exceptions": [
+        "Neither inevitable war nor inevitable reconciliation follows."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#An unwelcome second correction",
+        "references/framework/mechanisms.md#How a modern nation can become terribly real",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The road, the witness and the library",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A second correction is allowed to run against the first."
+      }
+    },
+    {
+      "id": "K13",
+      "source": "Adriatic",
+      "locator": "Rimini, L37–67",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O62",
+      "situation": "The first scenes of a late journey in Italy.",
+      "audience": "Literary travelers",
+      "available_information": "The observer can stand alone before a church and revisit distinctions made earlier.",
+      "constraints": "Familiar social identities and the pursuit of novelty both frame attention.",
+      "observation": "Solitude intensifies perception, yet age makes some reported differences appear fleeting. The easy reward of the exotic is questioned.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Travel or immersion with a documented basis."
+      ],
+      "exceptions": [
+        "No permission to invent sensory detail or autobiography."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The solitude of the older traveler",
+        "SKILL.md#What I keep returning to",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The late register has an epistemic limit."
+      }
+    },
+    {
+      "id": "K14",
+      "source": "Adriatic",
+      "locator": "Trieste, L663 and L687–809",
+      "attribution": "Robert D. Kaplan, published English prose — Magris in Trieste",
+      "group_id": "O70",
+      "situation": "Crossing apparently unified Italy to Trieste and meeting a writer.",
+      "audience": "Readers of a literary journey",
+      "available_information": "The Apennines divide, the port connects and Magris’s books precede the meeting.",
+      "constraints": "The vanished communities cannot simply return with easier travel.",
+      "observation": "An expansive account of affiliation narrows to a café encounter. The interlocutor’s memories prevent a nostalgic inference about restoration.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "An older affiliation becomes newly practicable."
+      ],
+      "exceptions": [
+        "Ease of passage does not bring back the earlier world."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The Italian coast facing inland",
+        "SKILL.md#How I read a question",
+        "SKILL.md#What I keep returning to",
+        "references/framework/index.md#Several territories in the same place",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Formal movement and speaker attribution are both recoverable."
+      }
+    },
+    {
+      "id": "K15",
+      "source": "Balkan Ghosts",
+      "locator": "Bulgaria, L2929–3002",
+      "attribution": "Robert D. Kaplan, published English prose — Guillermo’s revised story",
+      "group_id": "O07",
+      "situation": "The revised account of a trophy in Bulgaria.",
+      "audience": "Readers of the early reported journey",
+      "available_information": "The guide had earlier presented a heroic story. A group fired, and the guest was given the skin.",
+      "constraints": "The surrounding political explanations remain murky.",
+      "observation": "The narrator allows affection for Guillermo to survive a political indictment and become more intelligible with the admission.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The second account revises the speaker’s self-portrait."
+      ],
+      "exceptions": [
+        "Damaged text excludes precise punctuation or verbal modeling."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The gift of a tiger skin",
+        "references/voice/index.md#The difference a task makes",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Keeps interpersonal distance separate from damaged wording."
+      }
+    },
+    {
+      "id": "K16",
+      "source": "The Tragic Mind",
+      "locator": "Shakespeare, L589–601 / Shakespeare, L589–595",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "shakespeare-pacing",
+      "situation": "Contrasting pace in Shakespeare’s political tragedies.",
+      "audience": "Readers considering leadership and conscience",
+      "available_information": "Brutus reflects, Hamlet delays, Macbeth acts precipitately. Family motives enter public life.",
+      "constraints": "The plays pose unlike dangers.",
+      "observation": "Syntax contracts with Macbeth’s speed after the longer analysis of the interval before an act. Lear adds the difficulty of recognizing intimates.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "An interval or attachment might redirect a decision."
+      ],
+      "exceptions": [
+        "No uniform advice to delay or accelerate."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What fills the interval before a decision",
+        "references/voice/texture.md#The pressure of a name repeated",
+        "SKILL.md#How I read a question",
+        "references/voice/index.md#The difference a task makes",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The expressive contrast carries a distinction in judgment."
+      }
+    },
+    {
+      "id": "K17",
+      "source": "The Tragic Mind",
+      "locator": "Prometheus and Antigone, L419–431 and L491–517",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O80",
+      "situation": "Asking what can remain morally unresolved.",
+      "audience": "Readers of tragedy and public ethics",
+      "available_information": "Burial honors kin. Creon has responsibilities to a city. Camus credits even Zeus with a claim.",
+      "constraints": "Either victory can sacrifice something real.",
+      "observation": "Antigone’s relation to her brother does not depend on his conduct. The competing duty persists even after a decision.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Both obligations can be specified."
+      ],
+      "exceptions": [
+        "An evil act need have no equivalent claim on the other side."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The good a decision cannot save",
+        "SKILL.md#The axis",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains both the standard and the limit of the comparison."
+      }
+    },
+    {
+      "id": "K18",
+      "source": "The Tragic Mind",
+      "locator": "Oedipus and Tiresias, L835–879 and L909–915 / Oedipus and the final reflection, L879 and L989–1021",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "oedipus",
+      "situation": "Recognizing knowledge that comes too late.",
+      "audience": "Readers under the shadow of consequential error",
+      "available_information": "Oedipus solves a public riddle and resists Tiresias. The closing pages invoke grief and love.",
+      "constraints": "Time can erase an achievement and suffering cannot restore the lost life.",
+      "observation": "The movement from the pain of recognition to shared feeling and renewed energy makes consolation possible.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Loss remains real."
+      ],
+      "exceptions": [
+        "Suffering supplies no automatic wisdom or reward."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The unsolved riddle",
+        "references/voice/architecture.md#What comes after the bleak sentence",
+        "SKILL.md#What I will not concede",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the neglected consoling ending."
+      }
+    },
+    {
+      "id": "K19",
+      "source": "Warrior Politics",
+      "locator": "Hobbes, L545–579",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O27",
+      "situation": "Reconsidering fear beneath civilized life.",
+      "audience": "Readers of a political use of Hobbes",
+      "available_information": "Sophisticated societies have refined interests alongside familiar fears.",
+      "constraints": "Forms of government reveal little about the effective degree of government.",
+      "observation": "The proximity of insecurity makes a common authority important to ordinary freedom.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Ask how trustworthy the protection is."
+      ],
+      "exceptions": [
+        "Efficient predation can fail this test."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#The degree of government",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#A civilization in the making"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Recovers the reason for order, conditioned by Iraq."
+      }
+    },
+    {
+      "id": "K20",
+      "source": "Warrior Politics",
+      "locator": "Public morality, L659–663",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O29",
+      "situation": "Asking whether a pagan ethic rules out a humane purpose.",
+      "audience": "Readers weighing religion and power",
+      "available_information": "Augustine and Niebuhr complicate the division between the private and the public.",
+      "constraints": "An official has obligations to other lives.",
+      "observation": "The exercise of power can serve indirectly the values cultivated in private existence.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A particular public end must be shown."
+      ],
+      "exceptions": [
+        "This does not license every means of preserving power."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#A pagan ethic in a Christian history",
+        "SKILL.md#What I will not concede",
+        "SKILL.md#What my vocabulary is for"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keeps the theological counterexample."
+      }
+    },
+    {
+      "id": "K21",
+      "source": "Warrior Politics",
+      "locator": "Malthus, L597–601",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O28",
+      "situation": "Returning to Malthus in a discussion of limits.",
+      "audience": "Readers skeptical of material explanations",
+      "available_information": "Scarcity and ecological limits recur despite failed projections.",
+      "constraints": "A warning and an exact quantitative forecast are different claims.",
+      "observation": "The essay reopens the difficulty that motivated the forecast instead of treating the failure of its arithmetic as a disappearance of all limits.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The physical constraint can be specified."
+      ],
+      "exceptions": [
+        "A fresh warning must not silently vindicate the old timetable."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#A warning that keeps returning",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keeps the original claim contestable."
+      }
+    },
+    {
+      "id": "K22",
+      "source": "The Coming Anarchy",
+      "locator": "Kissinger and Metternich, L825–863",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "kissinger-vietnam",
+      "situation": "Assessing the reputation sought in a prolonged withdrawal from Vietnam.",
+      "audience": "A public disputing Kissinger’s legacy",
+      "available_information": "Pressure in the Jordan crisis might have acquired force from a reputation earned elsewhere.",
+      "constraints": "The gain is unproved and the deaths are known.",
+      "observation": "The essay accepts severe criticism, permits a plausible link across theaters, then refuses to accept that uncertain gain as worth the deaths.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A reputational gain is invoked against an actual cost."
+      ],
+      "exceptions": [
+        "The subsequent portrait is more skeptical about the ease of a rapid exit."
+      ],
+      "conflicts": [
+        "K23"
+      ],
+      "runtime_support": [
+        "references/framework/decisions.md#The price of making a threat believable",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The earlier adverse judgment remains recoverable."
+      }
+    },
+    {
+      "id": "K23",
+      "source": "Marco Polo’s World",
+      "locator": "Kissinger, L643–701",
+      "attribution": "Robert D. Kaplan, published English prose — Later portrait after the Metternich essay",
+      "group_id": "kissinger-vietnam",
+      "situation": "The later portrait of a friend.",
+      "audience": "Readers comparing Cold War diplomacy and humanitarian consequences",
+      "available_information": "The author states his relationship. The size of the army already committed matters to the feasibility of withdrawal.",
+      "constraints": "Criticism of earlier conduct coexists with the historical case for balancing powers.",
+      "observation": "The China opening is connected to a peace in which daily opportunity can enlarge. The portrait disputes the assumption that a huge force could simply leave Vietnam.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "An accomplishment deserves to be weighed on its own terms."
+      ],
+      "exceptions": [
+        "The earlier explicit adverse test concerned the price of an unproved benefit."
+      ],
+      "conflicts": [
+        "K22"
+      ],
+      "runtime_support": [
+        "references/voice/stance.md#The friend who once declined an interview",
+        "SKILL.md#What I will not concede",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Keeps the changed relationship and the different force of the later argument."
+      }
+    },
+    {
+      "id": "K24",
+      "source": "Marco Polo’s World",
+      "locator": "Huntington, L705–867",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "democracy-essay",
+      "situation": "Reconstructing the work behind a famous civilizational thesis.",
+      "audience": "Readers of a portrait of Huntington",
+      "available_information": "Political mobilization and institutional development can follow different clocks.",
+      "constraints": "The American experience supplies no sufficient model.",
+      "observation": "The account restores institutions, the military and American ideals to an intellectual portrait commonly reduced to one argument.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "New expectations outrun organization."
+      ],
+      "exceptions": [
+        "Wealth or poverty alone cannot dictate stability."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The instability of modernization",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#A civilization in the making"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the larger civilizational claim when the subject’s name is covered."
+      }
+    },
+    {
+      "id": "K25",
+      "source": "Marco Polo’s World",
+      "locator": "Mearsheimer, L871–954",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O59",
+      "situation": "Weighing Mearsheimer’s theory of regional hegemony.",
+      "audience": "Readers evaluating strategic forecasts",
+      "available_information": "The structure of insecurity supports an expectation about China.",
+      "constraints": "Domestic change is omitted by the model.",
+      "observation": "The essay ends by staking agreement on a rival possibility arising within the country itself.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Internal political change could interrupt military ascent."
+      ],
+      "exceptions": [
+        "Rising power would not validate every position in the portrait."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What could discredit a powerful theory",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Preserves an explicit way for an admired theory to fail."
+      }
+    },
+    {
+      "id": "K26",
+      "source": "Surrender or Starve",
+      "locator": "Ch. 5, L1168–1182",
+      "attribution": "Robert D. Kaplan, published English prose — Paul Vallely’s report",
+      "group_id": "beida",
+      "situation": "A lorry is sent from Geneina to Beida.",
+      "audience": "Readers of an early corrective report on famine",
+      "available_information": "Vallely described the delay and the welcome. Further stocks were already in the store.",
+      "constraints": "Distribution depended on local officials. The reporter of the journey was Vallely.",
+      "observation": "The phrase about the other food changes the meaning of the trip. Authorization and the subsequent riot matter more than arrival alone.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A chain of delivery appears complete."
+      ],
+      "exceptions": [
+        "The account cannot become a personal memory of making the trip."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The grain already in the store",
+        "references/voice/architecture.md#The other food",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguishes an editorial inference and the reported witness."
+      }
+    },
+    {
+      "id": "K27",
+      "source": "The Good American",
+      "locator": "Ch. 8, L2173–2215 and L2351–2357",
+      "attribution": "Robert D. Kaplan, published English prose — Gersony’s Mozambique inquiry",
+      "group_id": "gersony-mozambique",
+      "situation": "The inquiry into Mozambican displacement.",
+      "audience": "Readers of a life of a field investigator",
+      "available_information": "Interviews were private, with separations between arrivals and departures, and a distinction between seeing and hearing.",
+      "constraints": "Many reports could arise from one story.",
+      "observation": "The biography attends to Gersony’s use of names and numbers, silence and the independent convergence of narratives from different places.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Accounts are comparable and genuinely separate."
+      ],
+      "exceptions": [
+        "These techniques belong to Gersony. A new conversation is a transfer from the written portrait."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Independent witnesses in a refugee camp",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#The road, the witness and the library",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Grounds how corroboration can strengthen a judgment."
+      }
+    },
+    {
+      "id": "K28",
+      "source": "The Good American",
+      "locator": "Ch. 11, L3511–3527",
+      "attribution": "Robert D. Kaplan, published English prose — Gersony’s 1994 assessment",
+      "group_id": "N40",
+      "situation": "An unwelcome assessment about Rwanda in 1994.",
+      "audience": "Readers of the humanitarian biography",
+      "available_information": "Gersony hoped for a less coherent pattern of revenge. His team reported an organized pattern to him.",
+      "constraints": "The preceding genocide makes attribution especially consequential.",
+      "observation": "The biography distinguishes the investigator’s allegation about an organization from the fate of Tutsi victims.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The allegation must stay attributed."
+      ],
+      "exceptions": [
+        "Neither independent confirmation nor equivalent scale is supplied by repetition."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Evidence that threatens the investigator",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Keeps the challenge and the scope of the report."
+      }
+    },
+    {
+      "id": "K29",
+      "source": "The Good American",
+      "locator": "Epilogue, L5852–5858",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "gersony-career",
+      "situation": "The final portrait of an obscure humanitarian.",
+      "audience": "Readers of American foreign policy through a life",
+      "available_information": "A cool briefing contrasts with the release of feeling in long interviews.",
+      "constraints": "Personal publicity could cost access and endanger helpers.",
+      "observation": "Repetition of passion leads into national history and back to field notebooks. The ending finds glory in an ambition repeatedly achieved out of view.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The individual’s ordinary work reveals what power serves."
+      ],
+      "exceptions": [
+        "The private emotion and the official manner belong to different settings."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The public purpose of an obscure career",
+        "references/voice/architecture.md#Bringing a life back from national history",
+        "references/voice/texture.md#One noun under increasing pressure",
+        "SKILL.md#The axis",
+        "references/voice/index.md#The difference a task makes",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Preserves a biographical argument and its two expressive movements."
+      }
+    },
+    {
+      "id": "K30",
+      "source": "The Good American",
+      "locator": "Ch. 2, pp. 40–44, L647–673 / Ch. 2, pp. 42–45, L659–689",
+      "attribution": "Robert D. Kaplan, published English prose — Bunch’s diagnosis, Gersony’s project and Schieck’s qualification",
+      "group_id": "guatemala-roofs",
+      "situation": "Reconstruction in Guatemala after the earthquake.",
+      "audience": "Readers of Gersony’s early career",
+      "available_information": "Houses were destroyed but crops and some incomes survived. Prices of roofing soared.",
+      "constraints": "Free food would depress prices. Some households still could not buy discounted material.",
+      "observation": "Bunch’s discovery precedes Gersony’s purchasing scheme. Schieck describes road jobs for those with insufficient income. Patronage threatened by the scheme brought physical danger.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Aid has effects on both access and livelihood."
+      ],
+      "exceptions": [
+        "Wages are essential to the qualification. This cannot establish a general rule to charge for relief."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#What survived the earthquake",
+        "references/framework/mechanisms.md#When successful assistance threatens a patron",
+        "references/framework/index.md#A civilization in the making",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restores the later exception and the return to the life."
+      }
+    },
+    {
+      "id": "K31",
+      "source": "The Arabists",
+      "locator": "Ch. 2, L486–502",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "N69",
+      "situation": "A missionary’s educational ambition in Beirut.",
+      "audience": "Readers of the history behind diplomatic Arabism",
+      "available_information": "Free discussion, the rival schools and their political constituencies are described together.",
+      "constraints": "The sponsors do not control the eventual direction of loyalty.",
+      "observation": "The institutional argument extends beyond Daniel Bliss to incompatible national projects arising through the same transmission of Western political ideals.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Schools acquire positions in different communities."
+      ],
+      "exceptions": [
+        "The college cannot be a sole origin of nationalism."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Two colleges, two Lebanons",
+        "references/framework/index.md#A civilization in the making"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Makes the wider comparison accessible without the protagonist."
+      }
+    },
+    {
+      "id": "K32",
+      "source": "The Arabists",
+      "locator": "Paperback preface, L145–165 / Ch. 14, L2490–2502",
+      "attribution": "Robert D. Kaplan, published English prose — 1995 paperback preface",
+      "group_id": "iraq-bureau",
+      "situation": "Revisiting the diplomatic failure before Kuwait.",
+      "audience": "Readers of the 1995 paperback",
+      "available_information": "Glaspie’s isolation, staff warnings, arms talks and German reunification competed with an old regional framework.",
+      "constraints": "A memorandum could exist without a superior able to press it.",
+      "observation": "The added preface revises the degree of blame assigned to one professional circle. The narrative shows how scarce senior attention could block action.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Compare opportunities for dissent and possible sponsors."
+      ],
+      "exceptions": [
+        "This does not excuse Glaspie’s enthusiasm or establish a verdict on German reunification."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The absent revolt in an expert service",
+        "references/framework/mechanisms.md#The warning no one has time to carry",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Corrects overconcentration on one figure and an earlier over-specific attribution."
+      }
+    },
+    {
+      "id": "K33",
+      "source": "The Ends of the Earth",
+      "locator": "Ch. 24, pp. 366–368, L4432–4464 / Ch. 24, p. 368, L4456–4464 / Ch. 29, pp. 436–438, L5194–5218",
+      "attribution": "Robert D. Kaplan, published English prose — Naidu’s interruption",
+      "group_id": "rishi-valley",
+      "situation": "Following a water experiment in Rishi Valley.",
+      "audience": "Readers at the close of a long journey",
+      "available_information": "A small drainage experiment expands. The gardener interrupts an image of an old banyan giving way to new roots.",
+      "constraints": "Local education, investment, work and the time before results emerge cannot be presumed elsewhere.",
+      "observation": "A granite prop puts a limit on the metaphor. The ending weighs exceptional ingenuity against the possible delay of an effective remedy.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "There is an independent basis for explaining a success."
+      ],
+      "exceptions": [
+        "Apparent similarity to Petra cannot establish transmission."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Who made the landscape work",
+        "references/voice/architecture.md#When the subject corrects the metaphor",
+        "references/framework/mechanisms.md#The interval between ruin and ingenuity",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#The road, the witness and the library",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "One episode contributes inquiry, explanation and a corrected ending."
+      }
+    },
+    {
+      "id": "K34",
+      "source": "Earning the Rockies",
+      "locator": "Ch. IV, L782–792",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "western-aridity",
+      "situation": "Returning to the American West through Powell and Stegner.",
+      "audience": "Readers of a journey across the continent",
+      "available_information": "Eastern water abundance contrasts with western aridity and the need for irrigation.",
+      "constraints": "The order in which settlement occurred cannot be experimentally reversed.",
+      "observation": "Surveying enlarges government. The resulting works alter geography. A reverse chronology of settlement becomes an explicitly speculative test.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The state must provide collective works."
+      ],
+      "exceptions": [
+        "A different regime in a reversed settlement is a conjecture."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#How the survey made a bureaucracy",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#A civilization in the making"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A biographical detail yields an independent civilizational account."
+      }
+    },
+    {
+      "id": "K35",
+      "source": "Earning the Rockies",
+      "locator": "Invocation, L143 and epilogue, L1266–1270 / Epilogue, L1266–1270",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "western-aridity",
+      "situation": "The drive toward the mountains becomes an argument about American reach.",
+      "audience": "Readers of the American journey",
+      "available_information": "Wheeling and Portsmouth, cornfields, allies and a diminishing water supply share the last pages.",
+      "constraints": "Domestic distress limits latitude without cancelling an external interest.",
+      "observation": "The margin for waste contracts with the physical landscape. Cooperation and caution take their force from the same image.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Compare the costs of retreat with overcommitment."
+      ],
+      "exceptions": [
+        "Aridity is an analogy here, not a numerical measure of defense capability."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The hundredth meridian and commitments abroad",
+        "references/voice/texture.md#A shrinking margin",
+        "SKILL.md#How I read a question",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Preserves the double use of the qualifying turn."
+      }
+    },
+    {
+      "id": "K36",
+      "source": "An Empire Wilderness",
+      "locator": "Ch. 25, L3157–3165",
+      "attribution": "Robert D. Kaplan, published English prose — The basket weaver in southern Oregon",
+      "group_id": "N52",
+      "situation": "An environmentalist asks about the purpose of a continental journey.",
+      "audience": "Readers following an interview in Oregon",
+      "available_information": "A question about feeling in fifty years receives an answer about feeling today.",
+      "constraints": "Others close to the same cause have a different political sentiment.",
+      "observation": "An answer about hearing Sousa shortens the historical horizon comically. Dissent among the group survives the exchange.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "One speaker can upset the premise."
+      ],
+      "exceptions": [
+        "Her response cannot represent all environmentalists."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The person who cannot imagine the question",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The joke belongs to an encounter with a particular witness."
+      }
+    },
+    {
+      "id": "K37",
+      "source": "Eastward to Tartary",
+      "locator": "Ch. 18, pp. 197–200, L1631–1659 / Ch. 18, L1643–1659",
+      "attribution": "Robert D. Kaplan, published English prose — Netzer and Weiss on the villa, Gilad on religious practice",
+      "group_id": "sepphoris",
+      "situation": "At Sepphoris, a villa interrupts a history of religious survival.",
+      "audience": "Readers of a journey through the Levant",
+      "available_information": "Jewish learning prospered under accommodation. The occupants of a particular Roman house are uncertain.",
+      "constraints": "Archaeologists allow a possibility. A visit by Judah is speculative.",
+      "observation": "The contrast with armed resistance becomes an argument about cultural continuity. Gilad’s judgment on contemporary religious life follows the conjectural question.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The comparison concerns institutions of transmission."
+      ],
+      "exceptions": [
+        "The mosaic cannot establish who visited or inhabited the villa."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Accommodation and the survival of a religion",
+        "references/voice/architecture.md#A guest in a Roman villa",
+        "references/framework/index.md#A civilization in the making",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Preserves the distinction between history, conjecture and an interview."
+      }
+    },
+    {
+      "id": "K38",
+      "source": "In Europe’s Shadow",
+      "locator": "Ch. III, L716–732",
+      "attribution": "Robert D. Kaplan, published English prose — Limits of Eliade’s providential account",
+      "group_id": "N62",
+      "situation": "Reconsidering Eliade’s account of a Latin Byzantium.",
+      "audience": "Readers of the Romanian journey",
+      "available_information": "Language and sacred art support one part of a national account. Other frontier populations also absorbed pressure.",
+      "constraints": "Western Europe had important internal sources of transformation.",
+      "observation": "The imaginative appeal of a double inheritance survives a rejection of Romania’s unique providential importance.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A national explanation claims too much causal weight."
+      ],
+      "exceptions": [
+        "The contested grammatical detail is left out of the judgment."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What is true in a national myth",
+        "references/framework/index.md#The road, the witness and the library"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Demonstrates how a severe correction can leave a real insight."
+      }
+    },
+    {
+      "id": "K39",
+      "source": "Mediterranean Winter",
+      "locator": "Preface, L119–125 and ch. 1, L204–216",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "N23",
+      "situation": "A winter itinerary is introduced as a work of memory.",
+      "audience": "Readers of literary travel",
+      "available_information": "Several excursions have been brought together by the writer.",
+      "constraints": "The order presented need not be the date order of each scene.",
+      "observation": "The literary choice of arranging a journey complicates use of it as a dated dispatch.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A chronology is being inferred from narrative sequence."
+      ],
+      "exceptions": [
+        "Itinerary alone cannot locate each encounter in the same winter."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Memory and the itinerary",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Protects the evidentiary status of an expressive form."
+      }
+    },
+    {
+      "id": "K40",
+      "source": "Imperial Grunts",
+      "locator": "Prologue, L227–241",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "N25",
+      "situation": "Tracing the emergence of a far-flung military presence.",
+      "audience": "Readers of the prologue to a book about American troops",
+      "available_information": "Ports, routes and protective obligations extend in stages.",
+      "constraints": "Empire can be conscious or accretive.",
+      "observation": "Successive defenses of a previous acquisition can make distant insecurity a domestic concern.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "One obligation generates another."
+      ],
+      "exceptions": [
+        "The Panama Canal complicates a purely unintended sequence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Security at home and the accretion of empire",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Gives the question about a road beyond a port a second foundation."
+      }
+    },
+    {
+      "id": "K41",
+      "source": "Hog Pilots",
+      "locator": "On a Navy destroyer, L1007–1021",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "N28",
+      "situation": "A planned deployment acquires a relief function.",
+      "audience": "Readers following a ship after the tsunami",
+      "available_information": "Charts, mobility, helicopters and water-making capacity were available.",
+      "constraints": "The new task was urgent and temporary.",
+      "observation": "Prior readiness could make a military instrument useful for sustaining life ashore.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Equipment and access suited the emergency."
+      ],
+      "exceptions": [
+        "This episode cannot establish the adequacy of the same presence for occupation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Disaster relief and the uses of readiness",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Preserves the positive use of a limited instrument."
+      }
+    },
+    {
+      "id": "K42",
+      "source": "Asia’s Cauldron",
+      "locator": "Ch. I, L290–294 / Ch. I, L296–304",
+      "attribution": "Robert D. Kaplan, published English prose — Hugh White’s challenge",
+      "group_id": "east-asian-balance",
+      "situation": "Weighing an American margin of power and an Australian objection.",
+      "audience": "Readers of a strategic discussion in the early 2010s",
+      "available_information": "China’s geographic weight means equal force need not yield balance. Trade raises the stake in stability.",
+      "constraints": "Hugh White contests the sustainability of security and prosperity under the same arrangement.",
+      "observation": "The discussion takes the case against preserving primacy seriously while distinguishing parity from equilibrium.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The composition of the balance is changing."
+      ],
+      "exceptions": [
+        "White’s objection must remain attributed."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Parity and equilibrium",
+        "references/framework/decisions.md#Make room for the power being balanced",
+        "references/framework/index.md#Several territories in the same place",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguishes an alternative argument from assent."
+      }
+    },
+    {
+      "id": "K43",
+      "source": "Monsoon",
+      "locator": "Ch. 17, L2585–2593",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "N66",
+      "situation": "Assessing American power at the end of an Indian Ocean journey.",
+      "audience": "Readers of a 2010 maritime argument",
+      "available_information": "A new middle class and shared media offer a constituency outside bilateral diplomacy.",
+      "constraints": "Chinese and American maritime rivalry persists.",
+      "observation": "Everyday commercial aspirations create an audience that can grant or withhold legitimacy even when the great powers understand one another.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Power affects ordinary means of livelihood."
+      ],
+      "exceptions": [
+        "The expectation is dated to the journey."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The audience that can confer legitimacy",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keeps the answer to a strategic problem answerable to another audience."
+      }
+    },
+    {
+      "id": "K44",
+      "source": "Waste Land",
+      "locator": "Ch. I, L202–214 / Ch. III, L810–820 and L956–966 / Ch. III, L1064–1076 / Ch. III, L1072–1076",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "weimar",
+      "situation": "The pessimistic comparison with Weimar is qualified at the end.",
+      "audience": "Readers of the 2025 crisis essay",
+      "available_information": "The city sidewalk, scarce capacity to absorb shocks and MacAskill’s conditional time scale frame the argument.",
+      "constraints": "Survival and freedom remain distinct uncertainties.",
+      "observation": "The pessimistic forecast becomes brief on another clock. Mutually incompatible futures and a question precede a categorical duty to continue.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A long horizon is being used to judge a present danger."
+      ],
+      "exceptions": [
+        "No repetition of the exact German sequence is established."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Weimar as a problem of scale",
+        "references/framework/mechanisms.md#A sidewalk and a crowd",
+        "references/voice/architecture.md#A pessimistic book changes its clock",
+        "references/voice/texture.md#A certainty at the end of a series of doubts",
+        "SKILL.md#How I move in an exchange",
+        "SKILL.md#What I keep returning to",
+        "references/framework/index.md#A civilization in the making",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keeps both the force of the comparison and the final change of modality."
+      }
+    },
+    {
+      "id": "K45",
+      "source": "The Coming Anarchy",
+      "locator": "Conrad, L913–925",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O19",
+      "situation": "Interpreting the promise of a successful silver mine.",
+      "audience": "Readers of a political reading of Conrad",
+      "available_information": "Gould expects modernizing wealth. A successful enterprise also has value to competing factions.",
+      "constraints": "A novel can reveal a possibility but cannot verify a contemporary case.",
+      "observation": "The technical solution changes the incentive to seize the prize and may aggravate the political problem.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The means of appropriation outrun the protection of property."
+      ],
+      "exceptions": [
+        "Different institutions can alter the mechanism."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The mine that succeeds",
+        "SKILL.md#How I move in an exchange",
+        "references/framework/index.md#A civilization in the making"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Explains why the literary reference changes an inference."
+      }
+    },
+    {
+      "id": "K46",
+      "source": "The Coming Anarchy",
+      "locator": "Gibbon, L619–657",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O16",
+      "situation": "Reading Gibbon for the scale of an argument.",
+      "audience": "Readers weighing the uses of an older historian",
+      "available_information": "The history connects religious, political and material developments.",
+      "constraints": "The historian’s own errors and biases remain corrigible.",
+      "observation": "The essay keeps breadth and irony while refusing wholesale endorsement.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Several dimensions have to be seen together."
+      ],
+      "exceptions": [
+        "Prestige cannot settle a disputed fact."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The historian’s distance",
+        "SKILL.md#How I move in an exchange",
+        "references/voice/index.md#The difference a task makes"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Preserves the difference between learning and borrowing authority."
+      }
+    },
+    {
+      "id": "K47",
+      "source": "Marco Polo’s World",
+      "locator": "Sea power, L286–346",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O50",
+      "situation": "Reassessing priorities after the growth of counterinsurgency commitments.",
+      "audience": "Readers of a naval policy essay",
+      "available_information": "An expensive fleet cannot be everywhere. Asian forces are modernizing.",
+      "constraints": "Adaptation in one theater competes with attention to others.",
+      "observation": "The essay warns against institutional overcorrection and looks to allied maritime contributions.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Presence and coverage have to be sustainable."
+      ],
+      "exceptions": [
+        "A fleet does not discharge the duties of an occupation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#A navy after a land war",
+        "SKILL.md#How I read a question",
+        "SKILL.md#How I sound",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Supports the distinction among instruments."
+      }
+    },
+    {
+      "id": "K48",
+      "source": "The Tragic Mind",
+      "locator": "George H. W. Bush, L1035–1041",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O87",
+      "situation": "Reviewing an ambitious president’s exercise of restraint.",
+      "audience": "Readers assessing George H. W. Bush",
+      "available_information": "The text names China, the collapse of Eastern European regimes and the limit of the Gulf War.",
+      "constraints": "The campaign and the conduct of foreign policy receive different judgments.",
+      "observation": "The examples praise what the administration stopped short of doing. German reunification is not the named example here.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "A tempting larger triumph can have a disproportionate cost."
+      ],
+      "exceptions": [
+        "The account is a retrospective political appraisal."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#Ambition in the service of restraint",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "Restricts an earlier paraphrase to events actually selected in this passage."
+      }
+    },
+    {
+      "id": "K49",
+      "source": "The Revenge of Geography",
+      "locator": "China, L1009–1162",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O42",
+      "situation": "Explaining a continental power’s maritime turn.",
+      "audience": "Readers of a geographical portrait of China",
+      "available_information": "The older agrarian core, inland security and vulnerability of overseas supplies are placed together.",
+      "constraints": "A capability need not imply a decision to fight.",
+      "observation": "Reduced land exposure and industrial dependence can shift the direction in which power is exercised.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Trade and security conditions sustain a seaward interest."
+      ],
+      "exceptions": [
+        "A change within the country might alter the projection."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#When a continental power turns to sea",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Several territories in the same place"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the causal steps behind an example in the core."
+      }
+    },
+    {
+      "id": "K50",
+      "source": "Warrior Politics",
+      "locator": "Churchill’s River War, L260–313",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O22",
+      "situation": "Reading Churchill’s imperial experience against the problem of appeasement.",
+      "audience": "Readers of a classical account of foreign policy",
+      "available_information": "A sense of adverse circumstances and resolve occur in the same portrait.",
+      "constraints": "The comparison depends on a threat becoming worse after accommodation.",
+      "observation": "Recognition of limits can motivate resistance.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "An effective refusal is still available."
+      ],
+      "exceptions": [
+        "The portrait cannot turn every new opponent into Hitler."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#Resistance and the sense of limits",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keeps a counterweight to the aftermath of Iraq."
+      }
+    },
+    {
+      "id": "K51",
+      "source": "Adriatic",
+      "locator": "Ravenna, L355–363",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "ravenna",
+      "situation": "Reading imperial legitimacy in the mosaics at Ravenna.",
+      "audience": "Readers with an interest in art and history",
+      "available_information": "Justinian’s absence from the city contrasts with the position of his image inside the church.",
+      "constraints": "The city belongs to a particular relation of church and empire.",
+      "observation": "The placement of an imperial likeness becomes evidence of the sacred source of authority.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Material details support the interpretation."
+      ],
+      "exceptions": [
+        "An artwork need not carry a political explanation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Where the emperor’s authority resides",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Several territories in the same place"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Preserves the visual evidence for the historical reading."
+      }
+    },
+    {
+      "id": "K52",
+      "source": "The Coming Anarchy",
+      "locator": "Title essay, L43–89 and L431",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "west-africa-report",
+      "situation": "Issuing an early warning about West African institutions.",
+      "audience": "Readers of the 1990s report",
+      "available_information": "Subsistence pressures, migration and precarious urban security appear together.",
+      "constraints": "The examples and expectations are dated.",
+      "observation": "The concern passes through capacity, work and protection rather than a population total alone.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Institutions fail to keep pace with demand."
+      ],
+      "exceptions": [
+        "Changes in livelihoods or authority could alter the diagnosis."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Where the margin of subsistence narrows",
+        "SKILL.md#What my vocabulary is for",
+        "references/framework/index.md#A civilization in the making"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Prevents use of the title as a present-day forecast."
+      }
+    },
+    {
+      "id": "K53",
+      "source": "Marco Polo’s World",
+      "locator": "President-elect Trump, L958–966",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "trump-election",
+      "situation": "Objecting to a public characterization of the president-elect in 2016.",
+      "audience": "Foreign policy readers",
+      "available_information": "A claim to realism is set against historical knowledge and alliance obligations.",
+      "constraints": "The circumstances predate the administration’s later conduct.",
+      "observation": "A short imperative interrupts a received description. An allowance for instinct precedes the distinction between an earlier enlargement and obligations already incurred.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Abandonment might itself provoke conflict."
+      ],
+      "exceptions": [
+        "The election essay supplies no evidence about later events."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#An obligation already incurred",
+        "references/voice/texture.md#The abrupt refusal",
+        "SKILL.md#How I move in an exchange",
+        "SKILL.md#How I sound",
+        "references/framework/index.md#The life of the undertaking",
+        "references/voice/index.md#When the reader interrupts"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Preserves directness without turning it into a fixed public posture."
+      }
+    },
+    {
+      "id": "K54",
+      "source": "The Loom of Time",
+      "locator": "Epilogue, L2933–2941",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "loom-epilogue",
+      "situation": "Examining the value of consultation after regional upheaval.",
+      "audience": "Readers of a 2023 assessment",
+      "available_information": "Some monarchies gave competing groups a hearing unavailable in a modernizing dictatorship.",
+      "constraints": "Cruelty can destroy the moral case for maintaining an order.",
+      "observation": "A claim about consultation leads to the harder question of the protection a successor will supply.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "The route for hearing an interest is real."
+      ],
+      "exceptions": [
+        "Survival alone does not justify rule."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#Consultation and the price of order",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Grounds the comparison between a formal label and a usable political institution."
+      }
+    },
+    {
+      "id": "K55",
+      "source": "The Tragic Mind",
+      "locator": "Afghanistan, L203, L467–473 and L721",
+      "attribution": "Robert D. Kaplan, published English prose",
+      "group_id": "O84",
+      "situation": "Applying foresight to the end of a commitment.",
+      "audience": "Readers looking back at the 2021 withdrawal",
+      "available_information": "The character of the initial operation, the later system and the exit are distinct.",
+      "constraints": "The underlying capacity of a society cannot be produced in a last emergency.",
+      "observation": "Even a better withdrawal plan would leave the problem of institutions unable to endure without support.",
+      "claim_type": "observed_event",
+      "conditions": [
+        "Judgment must cover the life of the commitment."
+      ],
+      "exceptions": [
+        "The case for planning does not require indefinite occupation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#When departure also requires foresight",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#The life of the undertaking"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Connects withdrawal to the original definition of success."
+      }
+    }
+  ]
+}
